@@ -1,0 +1,24 @@
+{
+  "articles": 2225,
+  "subcategories": {
+    "clusters": 32,
+    "named_clusters": 28,
+    "articles_in_named_subcategories": 1583,
+    "spot_check_n": 60,
+    "spot_check_accuracy_corrected": 0.9,
+    "spot_check_accuracy_as_submitted": 0.217
+  },
+  "media_personalities": {
+    "people": 4918,
+    "people_with_job_from_context": 1890,
+    "spot_check_n": 60,
+    "spot_check_accuracy": 0.883
+  },
+  "april": {
+    "sentences": 118,
+    "articles": 105,
+    "spot_check_n": 40,
+    "spot_check_is_april_event": 0.95,
+    "spot_check_timing_correct": 0.825
+  }
+}

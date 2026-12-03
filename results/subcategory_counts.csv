@@ -1,0 +1,33 @@
+category,subcategory,n_articles
+business,Automotive,32
+business,Aviation,31
+business,Corporate Scandals & Regulation,37
+business,Global Economy & Trade,89
+business,Macroeconomy,108
+business,Mergers & Acquisitions,33
+business,Miscellaneous,115
+business,Oil & Energy,45
+business,Stock Markets & Exchanges,20
+entertainment,Box Office & Cinema,43
+entertainment,Film Awards,76
+entertainment,Miscellaneous,248
+entertainment,Theatre & Musicals,19
+politics,Immigration & Asylum,27
+politics,International Aid & Development,20
+politics,"Law, Order & Civil Liberties",55
+politics,Liberal Democrats,22
+politics,Miscellaneous,251
+politics,Parliament & Public Figures,23
+politics,UKIP & Smaller Parties,19
+sport,Athletics,69
+sport,Doping,27
+sport,Football,172
+sport,Rugby,151
+sport,Tennis,92
+tech,Broadband & Digital TV,56
+tech,Cybersecurity,75
+tech,Gaming,58
+tech,Miscellaneous,28
+tech,Mobile & Emerging Tech,136
+tech,Piracy & File Sharing,28
+tech,Search & Web Browsers,20

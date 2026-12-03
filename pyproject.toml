@@ -1,0 +1,42 @@
+[project]
+name = "bbc-nlp"
+version = "2.0.0"
+description = "Subcategory discovery, media-personality extraction and April event summaries for the BBC News dataset."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Prabhu Rajendran" }]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+topics = ["bertopic>=0.16", "sentence-transformers>=2.7", "umap-learn>=0.5", "hdbscan>=0.8"]
+ner = ["spacy>=3.7"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.15"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["models: needs the optional topics/ner dependencies"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 110
+extend-exclude = ["notebooks/2025-submission"]  # kept exactly as submitted
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]

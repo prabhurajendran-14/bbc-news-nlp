@@ -1,0 +1,11 @@
+# Dataset: download with scripts/download_data.py (copyright BBC)
+data/
+bbc/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+results/topics/

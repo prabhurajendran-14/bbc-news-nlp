@@ -1,0 +1,2226 @@
+doc_id,category,subcategory,submitted_subcategory
+business/001.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/002.txt,business,Global Economy & Trade,Stock Markets
+business/003.txt,business,Oil & Energy,Corporate Scandals
+business/004.txt,business,Aviation,Oil & Energy
+business/005.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/006.txt,business,Macroeconomy,Macroeconomy
+business/007.txt,business,Macroeconomy,Macroeconomy
+business/008.txt,business,Global Economy & Trade,Stock Markets
+business/009.txt,business,Global Economy & Trade,Stock Markets
+business/010.txt,business,Corporate Scandals & Regulation,European Economy
+business/011.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/012.txt,business,Global Economy & Trade,Stock Markets
+business/013.txt,business,Automotive,Aviation
+business/014.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/015.txt,business,Aviation,Oil & Energy
+business/016.txt,business,Miscellaneous,Miscellaneous
+business/017.txt,business,Miscellaneous,Miscellaneous
+business/018.txt,business,Global Economy & Trade,Stock Markets
+business/019.txt,business,Aviation,Oil & Energy
+business/020.txt,business,Macroeconomy,Macroeconomy
+business/021.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/022.txt,business,Macroeconomy,Macroeconomy
+business/023.txt,business,Macroeconomy,Macroeconomy
+business/024.txt,business,Global Economy & Trade,Stock Markets
+business/025.txt,business,Oil & Energy,Corporate Scandals
+business/026.txt,business,Automotive,Aviation
+business/027.txt,business,Miscellaneous,Miscellaneous
+business/028.txt,business,Miscellaneous,Miscellaneous
+business/029.txt,business,Miscellaneous,Miscellaneous
+business/030.txt,business,Miscellaneous,Miscellaneous
+business/031.txt,business,Miscellaneous,Miscellaneous
+business/032.txt,business,Miscellaneous,Miscellaneous
+business/033.txt,business,Global Economy & Trade,Stock Markets
+business/034.txt,business,Automotive,Aviation
+business/035.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/036.txt,business,Corporate Scandals & Regulation,European Economy
+business/037.txt,business,Oil & Energy,Corporate Scandals
+business/038.txt,business,Miscellaneous,Miscellaneous
+business/039.txt,business,Miscellaneous,Miscellaneous
+business/040.txt,business,Miscellaneous,Miscellaneous
+business/041.txt,business,Global Economy & Trade,Stock Markets
+business/042.txt,business,Miscellaneous,Miscellaneous
+business/043.txt,business,Global Economy & Trade,Stock Markets
+business/044.txt,business,Macroeconomy,Macroeconomy
+business/045.txt,business,Miscellaneous,Miscellaneous
+business/046.txt,business,Macroeconomy,Macroeconomy
+business/047.txt,business,Aviation,Oil & Energy
+business/048.txt,business,Miscellaneous,Miscellaneous
+business/049.txt,business,Automotive,Aviation
+business/050.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/051.txt,business,Automotive,Aviation
+business/052.txt,business,Macroeconomy,Macroeconomy
+business/053.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/054.txt,business,Automotive,Aviation
+business/055.txt,business,Global Economy & Trade,Stock Markets
+business/056.txt,business,Automotive,Aviation
+business/057.txt,business,Macroeconomy,Macroeconomy
+business/058.txt,business,Automotive,Aviation
+business/059.txt,business,Corporate Scandals & Regulation,European Economy
+business/060.txt,business,Corporate Scandals & Regulation,European Economy
+business/061.txt,business,Macroeconomy,Macroeconomy
+business/062.txt,business,Stock Markets & Exchanges,Automotive
+business/063.txt,business,Macroeconomy,Macroeconomy
+business/064.txt,business,Aviation,Oil & Energy
+business/065.txt,business,Miscellaneous,Miscellaneous
+business/066.txt,business,Macroeconomy,Macroeconomy
+business/067.txt,business,Global Economy & Trade,Stock Markets
+business/068.txt,business,Aviation,Oil & Energy
+business/069.txt,business,Aviation,Oil & Energy
+business/070.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/071.txt,business,Miscellaneous,Miscellaneous
+business/072.txt,business,Macroeconomy,Macroeconomy
+business/073.txt,business,Macroeconomy,Macroeconomy
+business/074.txt,business,Global Economy & Trade,Stock Markets
+business/075.txt,business,Miscellaneous,Miscellaneous
+business/076.txt,business,Global Economy & Trade,Stock Markets
+business/077.txt,business,Oil & Energy,Corporate Scandals
+business/078.txt,business,Automotive,Aviation
+business/079.txt,business,Miscellaneous,Miscellaneous
+business/080.txt,business,Miscellaneous,Miscellaneous
+business/081.txt,business,Automotive,Aviation
+business/082.txt,business,Stock Markets & Exchanges,Automotive
+business/083.txt,business,Oil & Energy,Corporate Scandals
+business/084.txt,business,Global Economy & Trade,Stock Markets
+business/085.txt,business,Macroeconomy,Macroeconomy
+business/086.txt,business,Macroeconomy,Macroeconomy
+business/087.txt,business,Corporate Scandals & Regulation,European Economy
+business/088.txt,business,Miscellaneous,Miscellaneous
+business/089.txt,business,Global Economy & Trade,Stock Markets
+business/090.txt,business,Macroeconomy,Macroeconomy
+business/091.txt,business,Oil & Energy,Corporate Scandals
+business/092.txt,business,Global Economy & Trade,Stock Markets
+business/093.txt,business,Global Economy & Trade,Stock Markets
+business/094.txt,business,Macroeconomy,Macroeconomy
+business/095.txt,business,Miscellaneous,Miscellaneous
+business/096.txt,business,Oil & Energy,Corporate Scandals
+business/097.txt,business,Global Economy & Trade,Stock Markets
+business/098.txt,business,Macroeconomy,Macroeconomy
+business/099.txt,business,Automotive,Aviation
+business/100.txt,business,Corporate Scandals & Regulation,European Economy
+business/101.txt,business,Macroeconomy,Macroeconomy
+business/102.txt,business,Corporate Scandals & Regulation,European Economy
+business/103.txt,business,Corporate Scandals & Regulation,European Economy
+business/104.txt,business,Corporate Scandals & Regulation,European Economy
+business/105.txt,business,Automotive,Aviation
+business/106.txt,business,Macroeconomy,Macroeconomy
+business/107.txt,business,Global Economy & Trade,Stock Markets
+business/108.txt,business,Macroeconomy,Macroeconomy
+business/109.txt,business,Stock Markets & Exchanges,Automotive
+business/110.txt,business,Macroeconomy,Macroeconomy
+business/111.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/112.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/113.txt,business,Miscellaneous,Miscellaneous
+business/114.txt,business,Corporate Scandals & Regulation,European Economy
+business/115.txt,business,Miscellaneous,Miscellaneous
+business/116.txt,business,Miscellaneous,Miscellaneous
+business/117.txt,business,Automotive,Aviation
+business/118.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/119.txt,business,Macroeconomy,Macroeconomy
+business/120.txt,business,Global Economy & Trade,Stock Markets
+business/121.txt,business,Macroeconomy,Macroeconomy
+business/122.txt,business,Corporate Scandals & Regulation,European Economy
+business/123.txt,business,Miscellaneous,Miscellaneous
+business/124.txt,business,Miscellaneous,Miscellaneous
+business/125.txt,business,Miscellaneous,Miscellaneous
+business/126.txt,business,Miscellaneous,Miscellaneous
+business/127.txt,business,Oil & Energy,Corporate Scandals
+business/128.txt,business,Aviation,Oil & Energy
+business/129.txt,business,Miscellaneous,Miscellaneous
+business/130.txt,business,Aviation,Oil & Energy
+business/131.txt,business,Oil & Energy,Corporate Scandals
+business/132.txt,business,Miscellaneous,Miscellaneous
+business/133.txt,business,Global Economy & Trade,Stock Markets
+business/134.txt,business,Macroeconomy,Macroeconomy
+business/135.txt,business,Miscellaneous,Miscellaneous
+business/136.txt,business,Oil & Energy,Corporate Scandals
+business/137.txt,business,Macroeconomy,Macroeconomy
+business/138.txt,business,Miscellaneous,Miscellaneous
+business/139.txt,business,Macroeconomy,Macroeconomy
+business/140.txt,business,Miscellaneous,Miscellaneous
+business/141.txt,business,Automotive,Aviation
+business/142.txt,business,Global Economy & Trade,Stock Markets
+business/143.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/144.txt,business,Miscellaneous,Miscellaneous
+business/145.txt,business,Miscellaneous,Miscellaneous
+business/146.txt,business,Macroeconomy,Macroeconomy
+business/147.txt,business,Global Economy & Trade,Stock Markets
+business/148.txt,business,Automotive,Aviation
+business/149.txt,business,Automotive,Aviation
+business/150.txt,business,Miscellaneous,Miscellaneous
+business/151.txt,business,Macroeconomy,Macroeconomy
+business/152.txt,business,Miscellaneous,Miscellaneous
+business/153.txt,business,Macroeconomy,Macroeconomy
+business/154.txt,business,Macroeconomy,Macroeconomy
+business/155.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/156.txt,business,Macroeconomy,Macroeconomy
+business/157.txt,business,Oil & Energy,Corporate Scandals
+business/158.txt,business,Oil & Energy,Corporate Scandals
+business/159.txt,business,Global Economy & Trade,Stock Markets
+business/160.txt,business,Automotive,Aviation
+business/161.txt,business,Corporate Scandals & Regulation,European Economy
+business/162.txt,business,Miscellaneous,Miscellaneous
+business/163.txt,business,Macroeconomy,Macroeconomy
+business/164.txt,business,Oil & Energy,Corporate Scandals
+business/165.txt,business,Macroeconomy,Macroeconomy
+business/166.txt,business,Stock Markets & Exchanges,Automotive
+business/167.txt,business,Global Economy & Trade,Stock Markets
+business/168.txt,business,Macroeconomy,Macroeconomy
+business/169.txt,business,Aviation,Oil & Energy
+business/170.txt,business,Macroeconomy,Macroeconomy
+business/171.txt,business,Stock Markets & Exchanges,Automotive
+business/172.txt,business,Macroeconomy,Macroeconomy
+business/173.txt,business,Miscellaneous,Miscellaneous
+business/174.txt,business,Miscellaneous,Miscellaneous
+business/175.txt,business,Macroeconomy,Macroeconomy
+business/176.txt,business,Miscellaneous,Miscellaneous
+business/177.txt,business,Macroeconomy,Macroeconomy
+business/178.txt,business,Global Economy & Trade,Stock Markets
+business/179.txt,business,Miscellaneous,Miscellaneous
+business/180.txt,business,Global Economy & Trade,Stock Markets
+business/181.txt,business,Oil & Energy,Corporate Scandals
+business/182.txt,business,Macroeconomy,Macroeconomy
+business/183.txt,business,Macroeconomy,Macroeconomy
+business/184.txt,business,Macroeconomy,Macroeconomy
+business/185.txt,business,Miscellaneous,Miscellaneous
+business/186.txt,business,Aviation,Oil & Energy
+business/187.txt,business,Global Economy & Trade,Stock Markets
+business/188.txt,business,Miscellaneous,Miscellaneous
+business/189.txt,business,Automotive,Aviation
+business/190.txt,business,Macroeconomy,Macroeconomy
+business/191.txt,business,Miscellaneous,Miscellaneous
+business/192.txt,business,Oil & Energy,Corporate Scandals
+business/193.txt,business,Stock Markets & Exchanges,Automotive
+business/194.txt,business,Macroeconomy,Macroeconomy
+business/195.txt,business,Macroeconomy,Macroeconomy
+business/196.txt,business,Corporate Scandals & Regulation,European Economy
+business/197.txt,business,Oil & Energy,Corporate Scandals
+business/198.txt,business,Oil & Energy,Corporate Scandals
+business/199.txt,business,Oil & Energy,Corporate Scandals
+business/200.txt,business,Global Economy & Trade,Stock Markets
+business/201.txt,business,Miscellaneous,Miscellaneous
+business/202.txt,business,Corporate Scandals & Regulation,European Economy
+business/203.txt,business,Stock Markets & Exchanges,Automotive
+business/204.txt,business,Global Economy & Trade,Stock Markets
+business/205.txt,business,Miscellaneous,Miscellaneous
+business/206.txt,business,Macroeconomy,Macroeconomy
+business/207.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/208.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/209.txt,business,Miscellaneous,Miscellaneous
+business/210.txt,business,Global Economy & Trade,Stock Markets
+business/211.txt,business,Automotive,Aviation
+business/212.txt,business,Automotive,Aviation
+business/213.txt,business,Global Economy & Trade,Stock Markets
+business/214.txt,business,Macroeconomy,Macroeconomy
+business/215.txt,business,Corporate Scandals & Regulation,European Economy
+business/216.txt,business,Automotive,Aviation
+business/217.txt,business,Oil & Energy,Corporate Scandals
+business/218.txt,business,Miscellaneous,Miscellaneous
+business/219.txt,business,Stock Markets & Exchanges,Automotive
+business/220.txt,business,Stock Markets & Exchanges,Automotive
+business/221.txt,business,Miscellaneous,Miscellaneous
+business/222.txt,business,Oil & Energy,Corporate Scandals
+business/223.txt,business,Stock Markets & Exchanges,Automotive
+business/224.txt,business,Miscellaneous,Miscellaneous
+business/225.txt,business,Macroeconomy,Macroeconomy
+business/226.txt,business,Miscellaneous,Miscellaneous
+business/227.txt,business,Macroeconomy,Macroeconomy
+business/228.txt,business,Global Economy & Trade,Stock Markets
+business/229.txt,business,Miscellaneous,Miscellaneous
+business/230.txt,business,Oil & Energy,Corporate Scandals
+business/231.txt,business,Miscellaneous,Miscellaneous
+business/232.txt,business,Corporate Scandals & Regulation,European Economy
+business/233.txt,business,Miscellaneous,Miscellaneous
+business/234.txt,business,Miscellaneous,Miscellaneous
+business/235.txt,business,Macroeconomy,Macroeconomy
+business/236.txt,business,Macroeconomy,Macroeconomy
+business/237.txt,business,Macroeconomy,Macroeconomy
+business/238.txt,business,Macroeconomy,Macroeconomy
+business/239.txt,business,Miscellaneous,Miscellaneous
+business/240.txt,business,Macroeconomy,Macroeconomy
+business/241.txt,business,Global Economy & Trade,Stock Markets
+business/242.txt,business,Miscellaneous,Miscellaneous
+business/243.txt,business,Macroeconomy,Macroeconomy
+business/244.txt,business,Aviation,Oil & Energy
+business/245.txt,business,Global Economy & Trade,Stock Markets
+business/246.txt,business,Corporate Scandals & Regulation,European Economy
+business/247.txt,business,Automotive,Aviation
+business/248.txt,business,Macroeconomy,Macroeconomy
+business/249.txt,business,Global Economy & Trade,Stock Markets
+business/250.txt,business,Miscellaneous,Miscellaneous
+business/251.txt,business,Miscellaneous,Miscellaneous
+business/252.txt,business,Miscellaneous,Miscellaneous
+business/253.txt,business,Macroeconomy,Macroeconomy
+business/254.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/255.txt,business,Macroeconomy,Macroeconomy
+business/256.txt,business,Macroeconomy,Macroeconomy
+business/257.txt,business,Global Economy & Trade,Stock Markets
+business/258.txt,business,Macroeconomy,Macroeconomy
+business/259.txt,business,Global Economy & Trade,Stock Markets
+business/260.txt,business,Global Economy & Trade,Stock Markets
+business/261.txt,business,Global Economy & Trade,Stock Markets
+business/262.txt,business,Global Economy & Trade,Stock Markets
+business/263.txt,business,Corporate Scandals & Regulation,European Economy
+business/264.txt,business,Stock Markets & Exchanges,Automotive
+business/265.txt,business,Corporate Scandals & Regulation,European Economy
+business/266.txt,business,Oil & Energy,Corporate Scandals
+business/267.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/268.txt,business,Macroeconomy,Macroeconomy
+business/269.txt,business,Aviation,Oil & Energy
+business/270.txt,business,Miscellaneous,Miscellaneous
+business/271.txt,business,Miscellaneous,Miscellaneous
+business/272.txt,business,Global Economy & Trade,Stock Markets
+business/273.txt,business,Global Economy & Trade,Stock Markets
+business/274.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/275.txt,business,Macroeconomy,Macroeconomy
+business/276.txt,business,Oil & Energy,Corporate Scandals
+business/277.txt,business,Global Economy & Trade,Stock Markets
+business/278.txt,business,Miscellaneous,Miscellaneous
+business/279.txt,business,Stock Markets & Exchanges,Automotive
+business/280.txt,business,Miscellaneous,Miscellaneous
+business/281.txt,business,Macroeconomy,Macroeconomy
+business/282.txt,business,Miscellaneous,Miscellaneous
+business/283.txt,business,Macroeconomy,Macroeconomy
+business/284.txt,business,Global Economy & Trade,Stock Markets
+business/285.txt,business,Macroeconomy,Macroeconomy
+business/286.txt,business,Miscellaneous,Miscellaneous
+business/287.txt,business,Macroeconomy,Macroeconomy
+business/288.txt,business,Miscellaneous,Miscellaneous
+business/289.txt,business,Macroeconomy,Macroeconomy
+business/290.txt,business,Macroeconomy,Macroeconomy
+business/291.txt,business,Corporate Scandals & Regulation,European Economy
+business/292.txt,business,Macroeconomy,Macroeconomy
+business/293.txt,business,Miscellaneous,Miscellaneous
+business/294.txt,business,Macroeconomy,Macroeconomy
+business/295.txt,business,Macroeconomy,Macroeconomy
+business/296.txt,business,Global Economy & Trade,Stock Markets
+business/297.txt,business,Miscellaneous,Miscellaneous
+business/298.txt,business,Corporate Scandals & Regulation,European Economy
+business/299.txt,business,Oil & Energy,Corporate Scandals
+business/300.txt,business,Miscellaneous,Miscellaneous
+business/301.txt,business,Global Economy & Trade,Stock Markets
+business/302.txt,business,Miscellaneous,Miscellaneous
+business/303.txt,business,Global Economy & Trade,Stock Markets
+business/304.txt,business,Aviation,Oil & Energy
+business/305.txt,business,Global Economy & Trade,Stock Markets
+business/306.txt,business,Macroeconomy,Macroeconomy
+business/307.txt,business,Oil & Energy,Corporate Scandals
+business/308.txt,business,Aviation,Oil & Energy
+business/309.txt,business,Miscellaneous,Miscellaneous
+business/310.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/311.txt,business,Global Economy & Trade,Stock Markets
+business/312.txt,business,Miscellaneous,Miscellaneous
+business/313.txt,business,Oil & Energy,Corporate Scandals
+business/314.txt,business,Oil & Energy,Corporate Scandals
+business/315.txt,business,Miscellaneous,Miscellaneous
+business/316.txt,business,Stock Markets & Exchanges,Automotive
+business/317.txt,business,Macroeconomy,Macroeconomy
+business/318.txt,business,Oil & Energy,Corporate Scandals
+business/319.txt,business,Stock Markets & Exchanges,Automotive
+business/320.txt,business,Global Economy & Trade,Stock Markets
+business/321.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/322.txt,business,Macroeconomy,Macroeconomy
+business/323.txt,business,Macroeconomy,Macroeconomy
+business/324.txt,business,Oil & Energy,Corporate Scandals
+business/325.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/326.txt,business,Corporate Scandals & Regulation,European Economy
+business/327.txt,business,Miscellaneous,Miscellaneous
+business/328.txt,business,Global Economy & Trade,Stock Markets
+business/329.txt,business,Macroeconomy,Macroeconomy
+business/330.txt,business,Global Economy & Trade,Stock Markets
+business/331.txt,business,Corporate Scandals & Regulation,European Economy
+business/332.txt,business,Oil & Energy,Corporate Scandals
+business/333.txt,business,Corporate Scandals & Regulation,European Economy
+business/334.txt,business,Oil & Energy,Corporate Scandals
+business/335.txt,business,Aviation,Oil & Energy
+business/336.txt,business,Corporate Scandals & Regulation,European Economy
+business/337.txt,business,Miscellaneous,Miscellaneous
+business/338.txt,business,Miscellaneous,Miscellaneous
+business/339.txt,business,Aviation,Oil & Energy
+business/340.txt,business,Global Economy & Trade,Stock Markets
+business/341.txt,business,Stock Markets & Exchanges,Automotive
+business/342.txt,business,Miscellaneous,Miscellaneous
+business/343.txt,business,Aviation,Oil & Energy
+business/344.txt,business,Global Economy & Trade,Stock Markets
+business/345.txt,business,Global Economy & Trade,Stock Markets
+business/346.txt,business,Global Economy & Trade,Stock Markets
+business/347.txt,business,Global Economy & Trade,Stock Markets
+business/348.txt,business,Aviation,Oil & Energy
+business/349.txt,business,Macroeconomy,Macroeconomy
+business/350.txt,business,Global Economy & Trade,Stock Markets
+business/351.txt,business,Miscellaneous,Miscellaneous
+business/352.txt,business,Oil & Energy,Corporate Scandals
+business/353.txt,business,Global Economy & Trade,Stock Markets
+business/354.txt,business,Global Economy & Trade,Stock Markets
+business/355.txt,business,Global Economy & Trade,Stock Markets
+business/356.txt,business,Macroeconomy,Macroeconomy
+business/357.txt,business,Oil & Energy,Corporate Scandals
+business/358.txt,business,Oil & Energy,Corporate Scandals
+business/359.txt,business,Automotive,Aviation
+business/360.txt,business,Global Economy & Trade,Stock Markets
+business/361.txt,business,Macroeconomy,Macroeconomy
+business/362.txt,business,Macroeconomy,Macroeconomy
+business/363.txt,business,Oil & Energy,Corporate Scandals
+business/364.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/365.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/366.txt,business,Miscellaneous,Miscellaneous
+business/367.txt,business,Miscellaneous,Miscellaneous
+business/368.txt,business,Macroeconomy,Macroeconomy
+business/369.txt,business,Miscellaneous,Miscellaneous
+business/370.txt,business,Macroeconomy,Macroeconomy
+business/371.txt,business,Macroeconomy,Macroeconomy
+business/372.txt,business,Global Economy & Trade,Stock Markets
+business/373.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/374.txt,business,Global Economy & Trade,Stock Markets
+business/375.txt,business,Macroeconomy,Macroeconomy
+business/376.txt,business,Global Economy & Trade,Stock Markets
+business/377.txt,business,Automotive,Aviation
+business/378.txt,business,Oil & Energy,Corporate Scandals
+business/379.txt,business,Oil & Energy,Corporate Scandals
+business/380.txt,business,Aviation,Oil & Energy
+business/381.txt,business,Miscellaneous,Miscellaneous
+business/382.txt,business,Macroeconomy,Macroeconomy
+business/383.txt,business,Macroeconomy,Macroeconomy
+business/384.txt,business,Macroeconomy,Macroeconomy
+business/385.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/386.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/387.txt,business,Macroeconomy,Macroeconomy
+business/388.txt,business,Miscellaneous,Miscellaneous
+business/389.txt,business,Global Economy & Trade,Stock Markets
+business/390.txt,business,Miscellaneous,Miscellaneous
+business/391.txt,business,Oil & Energy,Corporate Scandals
+business/392.txt,business,Stock Markets & Exchanges,Automotive
+business/393.txt,business,Miscellaneous,Miscellaneous
+business/394.txt,business,Aviation,Oil & Energy
+business/395.txt,business,Aviation,Oil & Energy
+business/396.txt,business,Miscellaneous,Miscellaneous
+business/397.txt,business,Macroeconomy,Macroeconomy
+business/398.txt,business,Global Economy & Trade,Stock Markets
+business/399.txt,business,Oil & Energy,Corporate Scandals
+business/400.txt,business,Corporate Scandals & Regulation,European Economy
+business/401.txt,business,Corporate Scandals & Regulation,European Economy
+business/402.txt,business,Macroeconomy,Macroeconomy
+business/403.txt,business,Corporate Scandals & Regulation,European Economy
+business/404.txt,business,Aviation,Oil & Energy
+business/405.txt,business,Macroeconomy,Macroeconomy
+business/406.txt,business,Macroeconomy,Macroeconomy
+business/407.txt,business,Aviation,Oil & Energy
+business/408.txt,business,Automotive,Aviation
+business/409.txt,business,Miscellaneous,Miscellaneous
+business/410.txt,business,Automotive,Aviation
+business/411.txt,business,Global Economy & Trade,Stock Markets
+business/412.txt,business,Global Economy & Trade,Stock Markets
+business/413.txt,business,Macroeconomy,Macroeconomy
+business/414.txt,business,Corporate Scandals & Regulation,European Economy
+business/415.txt,business,Macroeconomy,Macroeconomy
+business/416.txt,business,Macroeconomy,Macroeconomy
+business/417.txt,business,Miscellaneous,Miscellaneous
+business/418.txt,business,Miscellaneous,Miscellaneous
+business/419.txt,business,Corporate Scandals & Regulation,European Economy
+business/420.txt,business,Oil & Energy,Corporate Scandals
+business/421.txt,business,Stock Markets & Exchanges,Automotive
+business/422.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/423.txt,business,Global Economy & Trade,Stock Markets
+business/424.txt,business,Aviation,Oil & Energy
+business/425.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/426.txt,business,Oil & Energy,Corporate Scandals
+business/427.txt,business,Miscellaneous,Miscellaneous
+business/428.txt,business,Global Economy & Trade,Stock Markets
+business/429.txt,business,Global Economy & Trade,Stock Markets
+business/430.txt,business,Automotive,Aviation
+business/431.txt,business,Automotive,Aviation
+business/432.txt,business,Aviation,Oil & Energy
+business/433.txt,business,Oil & Energy,Corporate Scandals
+business/434.txt,business,Global Economy & Trade,Stock Markets
+business/435.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/436.txt,business,Macroeconomy,Macroeconomy
+business/437.txt,business,Corporate Scandals & Regulation,European Economy
+business/438.txt,business,Macroeconomy,Macroeconomy
+business/439.txt,business,Macroeconomy,Macroeconomy
+business/440.txt,business,Global Economy & Trade,Stock Markets
+business/441.txt,business,Global Economy & Trade,Stock Markets
+business/442.txt,business,Global Economy & Trade,Stock Markets
+business/443.txt,business,Miscellaneous,Miscellaneous
+business/444.txt,business,Oil & Energy,Corporate Scandals
+business/445.txt,business,Aviation,Oil & Energy
+business/446.txt,business,Miscellaneous,Miscellaneous
+business/447.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/448.txt,business,Corporate Scandals & Regulation,European Economy
+business/449.txt,business,Miscellaneous,Miscellaneous
+business/450.txt,business,Macroeconomy,Macroeconomy
+business/451.txt,business,Miscellaneous,Miscellaneous
+business/452.txt,business,Miscellaneous,Miscellaneous
+business/453.txt,business,Macroeconomy,Macroeconomy
+business/454.txt,business,Stock Markets & Exchanges,Automotive
+business/455.txt,business,Aviation,Oil & Energy
+business/456.txt,business,Oil & Energy,Corporate Scandals
+business/457.txt,business,Macroeconomy,Macroeconomy
+business/458.txt,business,Miscellaneous,Miscellaneous
+business/459.txt,business,Macroeconomy,Macroeconomy
+business/460.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/461.txt,business,Miscellaneous,Miscellaneous
+business/462.txt,business,Automotive,Aviation
+business/463.txt,business,Macroeconomy,Macroeconomy
+business/464.txt,business,Mergers & Acquisitions,Mergers & Acquisitions
+business/465.txt,business,Corporate Scandals & Regulation,European Economy
+business/466.txt,business,Aviation,Oil & Energy
+business/467.txt,business,Automotive,Aviation
+business/468.txt,business,Aviation,Oil & Energy
+business/469.txt,business,Global Economy & Trade,Stock Markets
+business/470.txt,business,Miscellaneous,Miscellaneous
+business/471.txt,business,Global Economy & Trade,Stock Markets
+business/472.txt,business,Miscellaneous,Miscellaneous
+business/473.txt,business,Miscellaneous,Miscellaneous
+business/474.txt,business,Aviation,Oil & Energy
+business/475.txt,business,Miscellaneous,Miscellaneous
+business/476.txt,business,Miscellaneous,Miscellaneous
+business/477.txt,business,Miscellaneous,Miscellaneous
+business/478.txt,business,Global Economy & Trade,Stock Markets
+business/479.txt,business,Automotive,Aviation
+business/480.txt,business,Miscellaneous,Miscellaneous
+business/481.txt,business,Macroeconomy,Macroeconomy
+business/482.txt,business,Global Economy & Trade,Stock Markets
+business/483.txt,business,Stock Markets & Exchanges,Automotive
+business/484.txt,business,Macroeconomy,Macroeconomy
+business/485.txt,business,Miscellaneous,Miscellaneous
+business/486.txt,business,Oil & Energy,Corporate Scandals
+business/487.txt,business,Global Economy & Trade,Stock Markets
+business/488.txt,business,Global Economy & Trade,Stock Markets
+business/489.txt,business,Miscellaneous,Miscellaneous
+business/490.txt,business,Global Economy & Trade,Stock Markets
+business/491.txt,business,Global Economy & Trade,Stock Markets
+business/492.txt,business,Miscellaneous,Miscellaneous
+business/493.txt,business,Miscellaneous,Miscellaneous
+business/494.txt,business,Corporate Scandals & Regulation,European Economy
+business/495.txt,business,Global Economy & Trade,Stock Markets
+business/496.txt,business,Global Economy & Trade,Stock Markets
+business/497.txt,business,Corporate Scandals & Regulation,European Economy
+business/498.txt,business,Miscellaneous,Miscellaneous
+business/499.txt,business,Miscellaneous,Miscellaneous
+business/500.txt,business,Stock Markets & Exchanges,Automotive
+business/501.txt,business,Miscellaneous,Miscellaneous
+business/502.txt,business,Miscellaneous,Miscellaneous
+business/503.txt,business,Automotive,Aviation
+business/504.txt,business,Global Economy & Trade,Stock Markets
+business/505.txt,business,Global Economy & Trade,Stock Markets
+business/506.txt,business,Corporate Scandals & Regulation,European Economy
+business/507.txt,business,Macroeconomy,Macroeconomy
+business/508.txt,business,Corporate Scandals & Regulation,European Economy
+business/509.txt,business,Macroeconomy,Macroeconomy
+business/510.txt,business,Miscellaneous,Miscellaneous
+entertainment/001.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/002.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/003.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/004.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/005.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/006.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/007.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/008.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/009.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/010.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/011.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/012.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/013.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/014.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/015.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/016.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/017.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/018.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/019.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/020.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/021.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/022.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/023.txt,entertainment,Film Awards,Film Awards
+entertainment/024.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/025.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/026.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/027.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/028.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/029.txt,entertainment,Film Awards,Film Awards
+entertainment/030.txt,entertainment,Film Awards,Film Awards
+entertainment/031.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/032.txt,entertainment,Film Awards,Film Awards
+entertainment/033.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/034.txt,entertainment,Film Awards,Film Awards
+entertainment/035.txt,entertainment,Film Awards,Film Awards
+entertainment/036.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/037.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/038.txt,entertainment,Film Awards,Film Awards
+entertainment/039.txt,entertainment,Film Awards,Film Awards
+entertainment/040.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/041.txt,entertainment,Film Awards,Film Awards
+entertainment/042.txt,entertainment,Film Awards,Film Awards
+entertainment/043.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/044.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/045.txt,entertainment,Film Awards,Film Awards
+entertainment/046.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/047.txt,entertainment,Film Awards,Film Awards
+entertainment/048.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/049.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/050.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/051.txt,entertainment,Film Awards,Film Awards
+entertainment/052.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/053.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/054.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/055.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/056.txt,entertainment,Film Awards,Film Awards
+entertainment/057.txt,entertainment,Film Awards,Film Awards
+entertainment/058.txt,entertainment,Film Awards,Film Awards
+entertainment/059.txt,entertainment,Film Awards,Film Awards
+entertainment/060.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/061.txt,entertainment,Film Awards,Film Awards
+entertainment/062.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/063.txt,entertainment,Film Awards,Film Awards
+entertainment/064.txt,entertainment,Film Awards,Film Awards
+entertainment/065.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/066.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/067.txt,entertainment,Film Awards,Film Awards
+entertainment/068.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/069.txt,entertainment,Film Awards,Film Awards
+entertainment/070.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/071.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/072.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/073.txt,entertainment,Film Awards,Film Awards
+entertainment/074.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/075.txt,entertainment,Film Awards,Film Awards
+entertainment/076.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/077.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/078.txt,entertainment,Film Awards,Film Awards
+entertainment/079.txt,entertainment,Film Awards,Film Awards
+entertainment/080.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/081.txt,entertainment,Film Awards,Film Awards
+entertainment/082.txt,entertainment,Film Awards,Film Awards
+entertainment/083.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/084.txt,entertainment,Film Awards,Film Awards
+entertainment/085.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/086.txt,entertainment,Film Awards,Film Awards
+entertainment/087.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/088.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/089.txt,entertainment,Film Awards,Film Awards
+entertainment/090.txt,entertainment,Film Awards,Film Awards
+entertainment/091.txt,entertainment,Film Awards,Film Awards
+entertainment/092.txt,entertainment,Film Awards,Film Awards
+entertainment/093.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/094.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/095.txt,entertainment,Film Awards,Film Awards
+entertainment/096.txt,entertainment,Film Awards,Film Awards
+entertainment/097.txt,entertainment,Film Awards,Film Awards
+entertainment/098.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/099.txt,entertainment,Film Awards,Film Awards
+entertainment/100.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/101.txt,entertainment,Film Awards,Film Awards
+entertainment/102.txt,entertainment,Film Awards,Film Awards
+entertainment/103.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/104.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/105.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/106.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/107.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/108.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/109.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/110.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/111.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/112.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/113.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/114.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/115.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/116.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/117.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/118.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/119.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/120.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/121.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/122.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/123.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/124.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/125.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/126.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/127.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/128.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/129.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/130.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/131.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/132.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/133.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/134.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/135.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/136.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/137.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/138.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/139.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/140.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/141.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/142.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/143.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/144.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/145.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/146.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/147.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/148.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/149.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/150.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/151.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/152.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/153.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/154.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/155.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/156.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/157.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/158.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/159.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/160.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/161.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/162.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/163.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/164.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/165.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/166.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/167.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/168.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/169.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/170.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/171.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/172.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/173.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/174.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/175.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/176.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/177.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/178.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/179.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/180.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/181.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/182.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/183.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/184.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/185.txt,entertainment,Film Awards,Film Awards
+entertainment/186.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/187.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/188.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/189.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/190.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/191.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/192.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/193.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/194.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/195.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/196.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/197.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/198.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/199.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/200.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/201.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/202.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/203.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/204.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/205.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/206.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/207.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/208.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/209.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/210.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/211.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/212.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/213.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/214.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/215.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/216.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/217.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/218.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/219.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/220.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/221.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/222.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/223.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/224.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/225.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/226.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/227.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/228.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/229.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/230.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/231.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/232.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/233.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/234.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/235.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/236.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/237.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/238.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/239.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/240.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/241.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/242.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/243.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/244.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/245.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/246.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/247.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/248.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/249.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/250.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/251.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/252.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/253.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/254.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/255.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/256.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/257.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/258.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/259.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/260.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/261.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/262.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/263.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/264.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/265.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/266.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/267.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/268.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/269.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/270.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/271.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/272.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/273.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/274.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/275.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/276.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/277.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/278.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/279.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/280.txt,entertainment,Film Awards,Film Awards
+entertainment/281.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/282.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/283.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/284.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/285.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/286.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/287.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/288.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/289.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/290.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/291.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/292.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/293.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/294.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/295.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/296.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/297.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/298.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/299.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/300.txt,entertainment,Film Awards,Film Awards
+entertainment/301.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/302.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/303.txt,entertainment,Film Awards,Film Awards
+entertainment/304.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/305.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/306.txt,entertainment,Film Awards,Film Awards
+entertainment/307.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/308.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/309.txt,entertainment,Film Awards,Film Awards
+entertainment/310.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/311.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/312.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/313.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/314.txt,entertainment,Film Awards,Film Awards
+entertainment/315.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/316.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/317.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/318.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/319.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/320.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/321.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/322.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/323.txt,entertainment,Film Awards,Film Awards
+entertainment/324.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/325.txt,entertainment,Film Awards,Film Awards
+entertainment/326.txt,entertainment,Film Awards,Film Awards
+entertainment/327.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/328.txt,entertainment,Film Awards,Film Awards
+entertainment/329.txt,entertainment,Film Awards,Film Awards
+entertainment/330.txt,entertainment,Film Awards,Film Awards
+entertainment/331.txt,entertainment,Film Awards,Film Awards
+entertainment/332.txt,entertainment,Film Awards,Film Awards
+entertainment/333.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/334.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/335.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/336.txt,entertainment,Film Awards,Film Awards
+entertainment/337.txt,entertainment,Film Awards,Film Awards
+entertainment/338.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/339.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/340.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/341.txt,entertainment,Film Awards,Film Awards
+entertainment/342.txt,entertainment,Film Awards,Film Awards
+entertainment/343.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/344.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/345.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/346.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/347.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/348.txt,entertainment,Film Awards,Film Awards
+entertainment/349.txt,entertainment,Film Awards,Film Awards
+entertainment/350.txt,entertainment,Film Awards,Film Awards
+entertainment/351.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/352.txt,entertainment,Film Awards,Film Awards
+entertainment/353.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/354.txt,entertainment,Film Awards,Film Awards
+entertainment/355.txt,entertainment,Film Awards,Film Awards
+entertainment/356.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/357.txt,entertainment,Film Awards,Film Awards
+entertainment/358.txt,entertainment,Theatre & Musicals,Music Industry
+entertainment/359.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/360.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/361.txt,entertainment,Film Awards,Film Awards
+entertainment/362.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/363.txt,entertainment,Film Awards,Film Awards
+entertainment/364.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/365.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/366.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/367.txt,entertainment,Film Awards,Film Awards
+entertainment/368.txt,entertainment,Film Awards,Film Awards
+entertainment/369.txt,entertainment,Film Awards,Film Awards
+entertainment/370.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/371.txt,entertainment,Film Awards,Film Awards
+entertainment/372.txt,entertainment,Film Awards,Film Awards
+entertainment/373.txt,entertainment,Film Awards,Film Awards
+entertainment/374.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/375.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/376.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/377.txt,entertainment,Film Awards,Film Awards
+entertainment/378.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/379.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/380.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/381.txt,entertainment,Miscellaneous,Miscellaneous
+entertainment/382.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/383.txt,entertainment,Film Awards,Film Awards
+entertainment/384.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/385.txt,entertainment,Box Office & Cinema,Theatre & Musicals
+entertainment/386.txt,entertainment,Miscellaneous,Miscellaneous
+politics/001.txt,politics,Miscellaneous,Miscellaneous
+politics/002.txt,politics,Miscellaneous,Miscellaneous
+politics/003.txt,politics,Miscellaneous,Miscellaneous
+politics/004.txt,politics,Miscellaneous,Miscellaneous
+politics/005.txt,politics,Miscellaneous,Miscellaneous
+politics/006.txt,politics,Miscellaneous,Miscellaneous
+politics/007.txt,politics,Miscellaneous,Miscellaneous
+politics/008.txt,politics,Parliament & Public Figures,Liberal Party
+politics/009.txt,politics,Miscellaneous,Miscellaneous
+politics/010.txt,politics,Miscellaneous,Miscellaneous
+politics/011.txt,politics,Miscellaneous,Miscellaneous
+politics/012.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/013.txt,politics,Immigration & Asylum,Immigration
+politics/014.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/015.txt,politics,Immigration & Asylum,Immigration
+politics/016.txt,politics,Miscellaneous,Miscellaneous
+politics/017.txt,politics,International Aid & Development,Home Office
+politics/018.txt,politics,Miscellaneous,Miscellaneous
+politics/019.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/020.txt,politics,Miscellaneous,Miscellaneous
+politics/021.txt,politics,Miscellaneous,Miscellaneous
+politics/022.txt,politics,Immigration & Asylum,Immigration
+politics/023.txt,politics,Miscellaneous,Miscellaneous
+politics/024.txt,politics,International Aid & Development,Home Office
+politics/025.txt,politics,Immigration & Asylum,Immigration
+politics/026.txt,politics,International Aid & Development,Home Office
+politics/027.txt,politics,Miscellaneous,Miscellaneous
+politics/028.txt,politics,Parliament & Public Figures,Liberal Party
+politics/029.txt,politics,International Aid & Development,Home Office
+politics/030.txt,politics,Miscellaneous,Miscellaneous
+politics/031.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/032.txt,politics,Miscellaneous,Miscellaneous
+politics/033.txt,politics,Miscellaneous,Miscellaneous
+politics/034.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/035.txt,politics,Immigration & Asylum,Immigration
+politics/036.txt,politics,Liberal Democrats,Labour Politics
+politics/037.txt,politics,Miscellaneous,Miscellaneous
+politics/038.txt,politics,Miscellaneous,Miscellaneous
+politics/039.txt,politics,Miscellaneous,Miscellaneous
+politics/040.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/041.txt,politics,Parliament & Public Figures,Liberal Party
+politics/042.txt,politics,Miscellaneous,Miscellaneous
+politics/043.txt,politics,Miscellaneous,Miscellaneous
+politics/044.txt,politics,Parliament & Public Figures,Liberal Party
+politics/045.txt,politics,Parliament & Public Figures,Liberal Party
+politics/046.txt,politics,Parliament & Public Figures,Liberal Party
+politics/047.txt,politics,Miscellaneous,Miscellaneous
+politics/048.txt,politics,Miscellaneous,Miscellaneous
+politics/049.txt,politics,Miscellaneous,Miscellaneous
+politics/050.txt,politics,Miscellaneous,Miscellaneous
+politics/051.txt,politics,Miscellaneous,Miscellaneous
+politics/052.txt,politics,Miscellaneous,Miscellaneous
+politics/053.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/054.txt,politics,Miscellaneous,Miscellaneous
+politics/055.txt,politics,Miscellaneous,Miscellaneous
+politics/056.txt,politics,Immigration & Asylum,Immigration
+politics/057.txt,politics,Miscellaneous,Miscellaneous
+politics/058.txt,politics,Miscellaneous,Miscellaneous
+politics/059.txt,politics,Liberal Democrats,Labour Politics
+politics/060.txt,politics,International Aid & Development,Home Office
+politics/061.txt,politics,Miscellaneous,Miscellaneous
+politics/062.txt,politics,Immigration & Asylum,Immigration
+politics/063.txt,politics,Miscellaneous,Miscellaneous
+politics/064.txt,politics,Immigration & Asylum,Immigration
+politics/065.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/066.txt,politics,Miscellaneous,Miscellaneous
+politics/067.txt,politics,Miscellaneous,Miscellaneous
+politics/068.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/069.txt,politics,Miscellaneous,Miscellaneous
+politics/070.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/071.txt,politics,Miscellaneous,Miscellaneous
+politics/072.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/073.txt,politics,Parliament & Public Figures,Liberal Party
+politics/074.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/075.txt,politics,Miscellaneous,Miscellaneous
+politics/076.txt,politics,Miscellaneous,Miscellaneous
+politics/077.txt,politics,Miscellaneous,Miscellaneous
+politics/078.txt,politics,Immigration & Asylum,Immigration
+politics/079.txt,politics,Miscellaneous,Miscellaneous
+politics/080.txt,politics,Miscellaneous,Miscellaneous
+politics/081.txt,politics,Miscellaneous,Miscellaneous
+politics/082.txt,politics,Miscellaneous,Miscellaneous
+politics/083.txt,politics,Miscellaneous,Miscellaneous
+politics/084.txt,politics,Miscellaneous,Miscellaneous
+politics/085.txt,politics,Miscellaneous,Miscellaneous
+politics/086.txt,politics,Miscellaneous,Miscellaneous
+politics/087.txt,politics,Immigration & Asylum,Immigration
+politics/088.txt,politics,Miscellaneous,Miscellaneous
+politics/089.txt,politics,Parliament & Public Figures,Liberal Party
+politics/090.txt,politics,Miscellaneous,Miscellaneous
+politics/091.txt,politics,Miscellaneous,Miscellaneous
+politics/092.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/093.txt,politics,Liberal Democrats,Labour Politics
+politics/094.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/095.txt,politics,Miscellaneous,Miscellaneous
+politics/096.txt,politics,Miscellaneous,Miscellaneous
+politics/097.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/098.txt,politics,Miscellaneous,Miscellaneous
+politics/099.txt,politics,Miscellaneous,Miscellaneous
+politics/100.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/101.txt,politics,Miscellaneous,Miscellaneous
+politics/102.txt,politics,Parliament & Public Figures,Liberal Party
+politics/103.txt,politics,Miscellaneous,Miscellaneous
+politics/104.txt,politics,Parliament & Public Figures,Liberal Party
+politics/105.txt,politics,Immigration & Asylum,Immigration
+politics/106.txt,politics,Immigration & Asylum,Immigration
+politics/107.txt,politics,Miscellaneous,Miscellaneous
+politics/108.txt,politics,Miscellaneous,Miscellaneous
+politics/109.txt,politics,Miscellaneous,Miscellaneous
+politics/110.txt,politics,Miscellaneous,Miscellaneous
+politics/111.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/112.txt,politics,Parliament & Public Figures,Liberal Party
+politics/113.txt,politics,Parliament & Public Figures,Liberal Party
+politics/114.txt,politics,Miscellaneous,Miscellaneous
+politics/115.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/116.txt,politics,Miscellaneous,Miscellaneous
+politics/117.txt,politics,Miscellaneous,Miscellaneous
+politics/118.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/119.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/120.txt,politics,Miscellaneous,Miscellaneous
+politics/121.txt,politics,Miscellaneous,Miscellaneous
+politics/122.txt,politics,Immigration & Asylum,Immigration
+politics/123.txt,politics,Miscellaneous,Miscellaneous
+politics/124.txt,politics,Miscellaneous,Miscellaneous
+politics/125.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/126.txt,politics,Miscellaneous,Miscellaneous
+politics/127.txt,politics,International Aid & Development,Home Office
+politics/128.txt,politics,Miscellaneous,Miscellaneous
+politics/129.txt,politics,International Aid & Development,Home Office
+politics/130.txt,politics,International Aid & Development,Home Office
+politics/131.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/132.txt,politics,Miscellaneous,Miscellaneous
+politics/133.txt,politics,Miscellaneous,Miscellaneous
+politics/134.txt,politics,Miscellaneous,Miscellaneous
+politics/135.txt,politics,International Aid & Development,Home Office
+politics/136.txt,politics,Miscellaneous,Miscellaneous
+politics/137.txt,politics,Miscellaneous,Miscellaneous
+politics/138.txt,politics,Miscellaneous,Miscellaneous
+politics/139.txt,politics,Miscellaneous,Miscellaneous
+politics/140.txt,politics,International Aid & Development,Home Office
+politics/141.txt,politics,Miscellaneous,Miscellaneous
+politics/142.txt,politics,Immigration & Asylum,Immigration
+politics/143.txt,politics,Immigration & Asylum,Immigration
+politics/144.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/145.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/146.txt,politics,Miscellaneous,Miscellaneous
+politics/147.txt,politics,Immigration & Asylum,Immigration
+politics/148.txt,politics,Miscellaneous,Miscellaneous
+politics/149.txt,politics,Miscellaneous,Miscellaneous
+politics/150.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/151.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/152.txt,politics,Miscellaneous,Miscellaneous
+politics/153.txt,politics,Immigration & Asylum,Immigration
+politics/154.txt,politics,Miscellaneous,Miscellaneous
+politics/155.txt,politics,Miscellaneous,Miscellaneous
+politics/156.txt,politics,Parliament & Public Figures,Liberal Party
+politics/157.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/158.txt,politics,Miscellaneous,Miscellaneous
+politics/159.txt,politics,Miscellaneous,Miscellaneous
+politics/160.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/161.txt,politics,Miscellaneous,Miscellaneous
+politics/162.txt,politics,Miscellaneous,Miscellaneous
+politics/163.txt,politics,Parliament & Public Figures,Liberal Party
+politics/164.txt,politics,International Aid & Development,Home Office
+politics/165.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/166.txt,politics,Miscellaneous,Miscellaneous
+politics/167.txt,politics,Miscellaneous,Miscellaneous
+politics/168.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/169.txt,politics,Miscellaneous,Miscellaneous
+politics/170.txt,politics,Miscellaneous,Miscellaneous
+politics/171.txt,politics,Miscellaneous,Miscellaneous
+politics/172.txt,politics,Miscellaneous,Miscellaneous
+politics/173.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/174.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/175.txt,politics,Miscellaneous,Miscellaneous
+politics/176.txt,politics,Immigration & Asylum,Immigration
+politics/177.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/178.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/179.txt,politics,Miscellaneous,Miscellaneous
+politics/180.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/181.txt,politics,Miscellaneous,Miscellaneous
+politics/182.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/183.txt,politics,Parliament & Public Figures,Liberal Party
+politics/184.txt,politics,Miscellaneous,Miscellaneous
+politics/185.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/186.txt,politics,Miscellaneous,Miscellaneous
+politics/187.txt,politics,Miscellaneous,Miscellaneous
+politics/188.txt,politics,Miscellaneous,Miscellaneous
+politics/189.txt,politics,Miscellaneous,Miscellaneous
+politics/190.txt,politics,Miscellaneous,Miscellaneous
+politics/191.txt,politics,International Aid & Development,Home Office
+politics/192.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/193.txt,politics,Immigration & Asylum,Immigration
+politics/194.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/195.txt,politics,International Aid & Development,Home Office
+politics/196.txt,politics,Miscellaneous,Miscellaneous
+politics/197.txt,politics,Miscellaneous,Miscellaneous
+politics/198.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/199.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/200.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/201.txt,politics,Immigration & Asylum,Immigration
+politics/202.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/203.txt,politics,International Aid & Development,Home Office
+politics/204.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/205.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/206.txt,politics,Parliament & Public Figures,Liberal Party
+politics/207.txt,politics,Miscellaneous,Miscellaneous
+politics/208.txt,politics,International Aid & Development,Home Office
+politics/209.txt,politics,Miscellaneous,Miscellaneous
+politics/210.txt,politics,Miscellaneous,Miscellaneous
+politics/211.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/212.txt,politics,Miscellaneous,Miscellaneous
+politics/213.txt,politics,Liberal Democrats,Labour Politics
+politics/214.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/215.txt,politics,Immigration & Asylum,Immigration
+politics/216.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/217.txt,politics,Miscellaneous,Miscellaneous
+politics/218.txt,politics,Miscellaneous,Miscellaneous
+politics/219.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/220.txt,politics,Immigration & Asylum,Immigration
+politics/221.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/222.txt,politics,Miscellaneous,Miscellaneous
+politics/223.txt,politics,Liberal Democrats,Labour Politics
+politics/224.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/225.txt,politics,Miscellaneous,Miscellaneous
+politics/226.txt,politics,Miscellaneous,Miscellaneous
+politics/227.txt,politics,Miscellaneous,Miscellaneous
+politics/228.txt,politics,Miscellaneous,Miscellaneous
+politics/229.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/230.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/231.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/232.txt,politics,Miscellaneous,Miscellaneous
+politics/233.txt,politics,Miscellaneous,Miscellaneous
+politics/234.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/235.txt,politics,Liberal Democrats,Labour Politics
+politics/236.txt,politics,Parliament & Public Figures,Liberal Party
+politics/237.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/238.txt,politics,Miscellaneous,Miscellaneous
+politics/239.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/240.txt,politics,Miscellaneous,Miscellaneous
+politics/241.txt,politics,Miscellaneous,Miscellaneous
+politics/242.txt,politics,Miscellaneous,Miscellaneous
+politics/243.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/244.txt,politics,Miscellaneous,Miscellaneous
+politics/245.txt,politics,Miscellaneous,Miscellaneous
+politics/246.txt,politics,Miscellaneous,Miscellaneous
+politics/247.txt,politics,Liberal Democrats,Labour Politics
+politics/248.txt,politics,Parliament & Public Figures,Liberal Party
+politics/249.txt,politics,Miscellaneous,Miscellaneous
+politics/250.txt,politics,Miscellaneous,Miscellaneous
+politics/251.txt,politics,Miscellaneous,Miscellaneous
+politics/252.txt,politics,Miscellaneous,Miscellaneous
+politics/253.txt,politics,Miscellaneous,Miscellaneous
+politics/254.txt,politics,Miscellaneous,Miscellaneous
+politics/255.txt,politics,Miscellaneous,Miscellaneous
+politics/256.txt,politics,Miscellaneous,Miscellaneous
+politics/257.txt,politics,Miscellaneous,Miscellaneous
+politics/258.txt,politics,Miscellaneous,Miscellaneous
+politics/259.txt,politics,Miscellaneous,Miscellaneous
+politics/260.txt,politics,Miscellaneous,Miscellaneous
+politics/261.txt,politics,Miscellaneous,Miscellaneous
+politics/262.txt,politics,Miscellaneous,Miscellaneous
+politics/263.txt,politics,Miscellaneous,Miscellaneous
+politics/264.txt,politics,Miscellaneous,Miscellaneous
+politics/265.txt,politics,Miscellaneous,Miscellaneous
+politics/266.txt,politics,Parliament & Public Figures,Liberal Party
+politics/267.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/268.txt,politics,Miscellaneous,Miscellaneous
+politics/269.txt,politics,Miscellaneous,Miscellaneous
+politics/270.txt,politics,Miscellaneous,Miscellaneous
+politics/271.txt,politics,Miscellaneous,Miscellaneous
+politics/272.txt,politics,Liberal Democrats,Labour Politics
+politics/273.txt,politics,Miscellaneous,Miscellaneous
+politics/274.txt,politics,International Aid & Development,Home Office
+politics/275.txt,politics,Miscellaneous,Miscellaneous
+politics/276.txt,politics,Miscellaneous,Miscellaneous
+politics/277.txt,politics,Miscellaneous,Miscellaneous
+politics/278.txt,politics,Miscellaneous,Miscellaneous
+politics/279.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/280.txt,politics,Miscellaneous,Miscellaneous
+politics/281.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/282.txt,politics,Miscellaneous,Miscellaneous
+politics/283.txt,politics,Liberal Democrats,Labour Politics
+politics/284.txt,politics,Liberal Democrats,Labour Politics
+politics/285.txt,politics,Miscellaneous,Miscellaneous
+politics/286.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/287.txt,politics,Miscellaneous,Miscellaneous
+politics/288.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/289.txt,politics,Parliament & Public Figures,Liberal Party
+politics/290.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/291.txt,politics,Miscellaneous,Miscellaneous
+politics/292.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/293.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/294.txt,politics,Miscellaneous,Miscellaneous
+politics/295.txt,politics,Miscellaneous,Miscellaneous
+politics/296.txt,politics,Miscellaneous,Miscellaneous
+politics/297.txt,politics,Miscellaneous,Miscellaneous
+politics/298.txt,politics,Liberal Democrats,Labour Politics
+politics/299.txt,politics,Miscellaneous,Miscellaneous
+politics/300.txt,politics,Miscellaneous,Miscellaneous
+politics/301.txt,politics,Liberal Democrats,Labour Politics
+politics/302.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/303.txt,politics,Miscellaneous,Miscellaneous
+politics/304.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/305.txt,politics,Miscellaneous,Miscellaneous
+politics/306.txt,politics,Miscellaneous,Miscellaneous
+politics/307.txt,politics,Miscellaneous,Miscellaneous
+politics/308.txt,politics,Miscellaneous,Miscellaneous
+politics/309.txt,politics,Miscellaneous,Miscellaneous
+politics/310.txt,politics,Miscellaneous,Miscellaneous
+politics/311.txt,politics,Miscellaneous,Miscellaneous
+politics/312.txt,politics,Miscellaneous,Miscellaneous
+politics/313.txt,politics,Miscellaneous,Miscellaneous
+politics/314.txt,politics,Miscellaneous,Miscellaneous
+politics/315.txt,politics,Miscellaneous,Miscellaneous
+politics/316.txt,politics,Miscellaneous,Miscellaneous
+politics/317.txt,politics,Miscellaneous,Miscellaneous
+politics/318.txt,politics,Immigration & Asylum,Immigration
+politics/319.txt,politics,Miscellaneous,Miscellaneous
+politics/320.txt,politics,Parliament & Public Figures,Liberal Party
+politics/321.txt,politics,Miscellaneous,Miscellaneous
+politics/322.txt,politics,Miscellaneous,Miscellaneous
+politics/323.txt,politics,Liberal Democrats,Labour Politics
+politics/324.txt,politics,Miscellaneous,Miscellaneous
+politics/325.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/326.txt,politics,Miscellaneous,Miscellaneous
+politics/327.txt,politics,Miscellaneous,Miscellaneous
+politics/328.txt,politics,Miscellaneous,Miscellaneous
+politics/329.txt,politics,Miscellaneous,Miscellaneous
+politics/330.txt,politics,Miscellaneous,Miscellaneous
+politics/331.txt,politics,Miscellaneous,Miscellaneous
+politics/332.txt,politics,Miscellaneous,Miscellaneous
+politics/333.txt,politics,UKIP & Smaller Parties,Foreign Aid
+politics/334.txt,politics,Immigration & Asylum,Immigration
+politics/335.txt,politics,Liberal Democrats,Labour Politics
+politics/336.txt,politics,Miscellaneous,Miscellaneous
+politics/337.txt,politics,Miscellaneous,Miscellaneous
+politics/338.txt,politics,Liberal Democrats,Labour Politics
+politics/339.txt,politics,Liberal Democrats,Labour Politics
+politics/340.txt,politics,Liberal Democrats,Labour Politics
+politics/341.txt,politics,Liberal Democrats,Labour Politics
+politics/342.txt,politics,Miscellaneous,Miscellaneous
+politics/343.txt,politics,Parliament & Public Figures,Liberal Party
+politics/344.txt,politics,Miscellaneous,Miscellaneous
+politics/345.txt,politics,Miscellaneous,Miscellaneous
+politics/346.txt,politics,Miscellaneous,Miscellaneous
+politics/347.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/348.txt,politics,Miscellaneous,Miscellaneous
+politics/349.txt,politics,Miscellaneous,Miscellaneous
+politics/350.txt,politics,Miscellaneous,Miscellaneous
+politics/351.txt,politics,Miscellaneous,Miscellaneous
+politics/352.txt,politics,Miscellaneous,Miscellaneous
+politics/353.txt,politics,Miscellaneous,Miscellaneous
+politics/354.txt,politics,Miscellaneous,Miscellaneous
+politics/355.txt,politics,Miscellaneous,Miscellaneous
+politics/356.txt,politics,Miscellaneous,Miscellaneous
+politics/357.txt,politics,Miscellaneous,Miscellaneous
+politics/358.txt,politics,Miscellaneous,Miscellaneous
+politics/359.txt,politics,Miscellaneous,Miscellaneous
+politics/360.txt,politics,Miscellaneous,Miscellaneous
+politics/361.txt,politics,Miscellaneous,Miscellaneous
+politics/362.txt,politics,Miscellaneous,Miscellaneous
+politics/363.txt,politics,Liberal Democrats,Labour Politics
+politics/364.txt,politics,Miscellaneous,Miscellaneous
+politics/365.txt,politics,Miscellaneous,Miscellaneous
+politics/366.txt,politics,International Aid & Development,Home Office
+politics/367.txt,politics,Miscellaneous,Miscellaneous
+politics/368.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/369.txt,politics,Miscellaneous,Miscellaneous
+politics/370.txt,politics,Immigration & Asylum,Immigration
+politics/371.txt,politics,Immigration & Asylum,Immigration
+politics/372.txt,politics,Miscellaneous,Miscellaneous
+politics/373.txt,politics,Miscellaneous,Miscellaneous
+politics/374.txt,politics,Miscellaneous,Miscellaneous
+politics/375.txt,politics,Miscellaneous,Miscellaneous
+politics/376.txt,politics,Miscellaneous,Miscellaneous
+politics/377.txt,politics,Miscellaneous,Miscellaneous
+politics/378.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/379.txt,politics,Miscellaneous,Miscellaneous
+politics/380.txt,politics,Miscellaneous,Miscellaneous
+politics/381.txt,politics,Miscellaneous,Miscellaneous
+politics/382.txt,politics,Immigration & Asylum,Immigration
+politics/383.txt,politics,Miscellaneous,Miscellaneous
+politics/384.txt,politics,"Law, Order & Civil Liberties",UKIP & Right-Wing
+politics/385.txt,politics,International Aid & Development,Home Office
+politics/386.txt,politics,Miscellaneous,Miscellaneous
+politics/387.txt,politics,Miscellaneous,Miscellaneous
+politics/388.txt,politics,Miscellaneous,Miscellaneous
+politics/389.txt,politics,Miscellaneous,Miscellaneous
+politics/390.txt,politics,Miscellaneous,Miscellaneous
+politics/391.txt,politics,Miscellaneous,Miscellaneous
+politics/392.txt,politics,International Aid & Development,Home Office
+politics/393.txt,politics,Parliament & Public Figures,Liberal Party
+politics/394.txt,politics,Miscellaneous,Miscellaneous
+politics/395.txt,politics,Miscellaneous,Miscellaneous
+politics/396.txt,politics,Miscellaneous,Miscellaneous
+politics/397.txt,politics,Miscellaneous,Miscellaneous
+politics/398.txt,politics,Liberal Democrats,Labour Politics
+politics/399.txt,politics,Miscellaneous,Miscellaneous
+politics/400.txt,politics,Miscellaneous,Miscellaneous
+politics/401.txt,politics,Miscellaneous,Miscellaneous
+politics/402.txt,politics,Miscellaneous,Miscellaneous
+politics/403.txt,politics,Liberal Democrats,Labour Politics
+politics/404.txt,politics,Miscellaneous,Miscellaneous
+politics/405.txt,politics,Miscellaneous,Miscellaneous
+politics/406.txt,politics,Miscellaneous,Miscellaneous
+politics/407.txt,politics,International Aid & Development,Home Office
+politics/408.txt,politics,Miscellaneous,Miscellaneous
+politics/409.txt,politics,Miscellaneous,Miscellaneous
+politics/410.txt,politics,Miscellaneous,Miscellaneous
+politics/411.txt,politics,Miscellaneous,Miscellaneous
+politics/412.txt,politics,Miscellaneous,Miscellaneous
+politics/413.txt,politics,Miscellaneous,Miscellaneous
+politics/414.txt,politics,Miscellaneous,Miscellaneous
+politics/415.txt,politics,Miscellaneous,Miscellaneous
+politics/416.txt,politics,Miscellaneous,Miscellaneous
+politics/417.txt,politics,Liberal Democrats,Labour Politics
+sport/001.txt,sport,Athletics,Football
+sport/002.txt,sport,Athletics,Football
+sport/003.txt,sport,Athletics,Football
+sport/004.txt,sport,Doping,Rugby
+sport/005.txt,sport,Athletics,Football
+sport/006.txt,sport,Athletics,Football
+sport/007.txt,sport,Athletics,Football
+sport/008.txt,sport,Athletics,Football
+sport/009.txt,sport,Athletics,Football
+sport/010.txt,sport,Athletics,Football
+sport/011.txt,sport,Athletics,Football
+sport/012.txt,sport,Athletics,Football
+sport/013.txt,sport,Athletics,Football
+sport/014.txt,sport,Athletics,Football
+sport/015.txt,sport,Athletics,Football
+sport/016.txt,sport,Doping,Rugby
+sport/017.txt,sport,Doping,Rugby
+sport/018.txt,sport,Athletics,Football
+sport/019.txt,sport,Athletics,Football
+sport/020.txt,sport,Athletics,Football
+sport/021.txt,sport,Athletics,Football
+sport/022.txt,sport,Athletics,Football
+sport/023.txt,sport,Doping,Rugby
+sport/024.txt,sport,Athletics,Football
+sport/025.txt,sport,Athletics,Football
+sport/026.txt,sport,Doping,Rugby
+sport/027.txt,sport,Athletics,Football
+sport/028.txt,sport,Athletics,Football
+sport/029.txt,sport,Athletics,Football
+sport/030.txt,sport,Athletics,Football
+sport/031.txt,sport,Athletics,Football
+sport/032.txt,sport,Athletics,Football
+sport/033.txt,sport,Doping,Rugby
+sport/034.txt,sport,Athletics,Football
+sport/035.txt,sport,Doping,Rugby
+sport/036.txt,sport,Doping,Rugby
+sport/037.txt,sport,Athletics,Football
+sport/038.txt,sport,Athletics,Football
+sport/039.txt,sport,Doping,Rugby
+sport/040.txt,sport,Athletics,Football
+sport/041.txt,sport,Athletics,Football
+sport/042.txt,sport,Athletics,Football
+sport/043.txt,sport,Athletics,Football
+sport/044.txt,sport,Doping,Rugby
+sport/045.txt,sport,Doping,Rugby
+sport/046.txt,sport,Doping,Rugby
+sport/047.txt,sport,Doping,Rugby
+sport/048.txt,sport,Doping,Rugby
+sport/049.txt,sport,Doping,Rugby
+sport/050.txt,sport,Doping,Rugby
+sport/051.txt,sport,Doping,Rugby
+sport/052.txt,sport,Athletics,Football
+sport/053.txt,sport,Athletics,Football
+sport/054.txt,sport,Doping,Rugby
+sport/055.txt,sport,Athletics,Football
+sport/056.txt,sport,Athletics,Football
+sport/057.txt,sport,Athletics,Football
+sport/058.txt,sport,Athletics,Football
+sport/059.txt,sport,Athletics,Football
+sport/060.txt,sport,Athletics,Football
+sport/061.txt,sport,Athletics,Football
+sport/062.txt,sport,Athletics,Football
+sport/063.txt,sport,Athletics,Football
+sport/064.txt,sport,Athletics,Football
+sport/065.txt,sport,Athletics,Football
+sport/066.txt,sport,Athletics,Football
+sport/067.txt,sport,Athletics,Football
+sport/068.txt,sport,Athletics,Football
+sport/069.txt,sport,Athletics,Football
+sport/070.txt,sport,Athletics,Football
+sport/071.txt,sport,Athletics,Football
+sport/072.txt,sport,Athletics,Football
+sport/073.txt,sport,Athletics,Football
+sport/074.txt,sport,Athletics,Football
+sport/075.txt,sport,Athletics,Football
+sport/076.txt,sport,Athletics,Football
+sport/077.txt,sport,Athletics,Football
+sport/078.txt,sport,Athletics,Football
+sport/079.txt,sport,Doping,Rugby
+sport/080.txt,sport,Doping,Rugby
+sport/081.txt,sport,Doping,Rugby
+sport/082.txt,sport,Doping,Rugby
+sport/083.txt,sport,Athletics,Football
+sport/084.txt,sport,Athletics,Football
+sport/085.txt,sport,Athletics,Football
+sport/086.txt,sport,Athletics,Football
+sport/087.txt,sport,Athletics,Football
+sport/088.txt,sport,Doping,Rugby
+sport/089.txt,sport,Doping,Rugby
+sport/090.txt,sport,Athletics,Football
+sport/091.txt,sport,Doping,Rugby
+sport/092.txt,sport,Doping,Rugby
+sport/093.txt,sport,Athletics,Football
+sport/094.txt,sport,Athletics,Football
+sport/095.txt,sport,Football,Olympics
+sport/096.txt,sport,Football,Olympics
+sport/097.txt,sport,Football,Olympics
+sport/098.txt,sport,Football,Olympics
+sport/099.txt,sport,Rugby,Doping
+sport/100.txt,sport,Football,Olympics
+sport/101.txt,sport,Football,Olympics
+sport/102.txt,sport,Football,Olympics
+sport/103.txt,sport,Football,Olympics
+sport/104.txt,sport,Football,Olympics
+sport/105.txt,sport,Football,Olympics
+sport/106.txt,sport,Football,Olympics
+sport/107.txt,sport,Football,Olympics
+sport/108.txt,sport,Football,Olympics
+sport/109.txt,sport,Football,Olympics
+sport/110.txt,sport,Football,Olympics
+sport/111.txt,sport,Football,Olympics
+sport/112.txt,sport,Football,Olympics
+sport/113.txt,sport,Rugby,Doping
+sport/114.txt,sport,Football,Olympics
+sport/115.txt,sport,Rugby,Doping
+sport/116.txt,sport,Football,Olympics
+sport/117.txt,sport,Football,Olympics
+sport/118.txt,sport,Football,Olympics
+sport/119.txt,sport,Rugby,Doping
+sport/120.txt,sport,Football,Olympics
+sport/121.txt,sport,Football,Olympics
+sport/122.txt,sport,Football,Olympics
+sport/123.txt,sport,Rugby,Doping
+sport/124.txt,sport,Football,Olympics
+sport/125.txt,sport,Football,Olympics
+sport/126.txt,sport,Football,Olympics
+sport/127.txt,sport,Football,Olympics
+sport/128.txt,sport,Rugby,Doping
+sport/129.txt,sport,Rugby,Doping
+sport/130.txt,sport,Football,Olympics
+sport/131.txt,sport,Football,Olympics
+sport/132.txt,sport,Rugby,Doping
+sport/133.txt,sport,Rugby,Doping
+sport/134.txt,sport,Rugby,Doping
+sport/135.txt,sport,Football,Olympics
+sport/136.txt,sport,Doping,Rugby
+sport/137.txt,sport,Football,Olympics
+sport/138.txt,sport,Football,Olympics
+sport/139.txt,sport,Football,Olympics
+sport/140.txt,sport,Football,Olympics
+sport/141.txt,sport,Football,Olympics
+sport/142.txt,sport,Football,Olympics
+sport/143.txt,sport,Football,Olympics
+sport/144.txt,sport,Football,Olympics
+sport/145.txt,sport,Football,Olympics
+sport/146.txt,sport,Football,Olympics
+sport/147.txt,sport,Football,Olympics
+sport/148.txt,sport,Football,Olympics
+sport/149.txt,sport,Football,Olympics
+sport/150.txt,sport,Football,Olympics
+sport/151.txt,sport,Football,Olympics
+sport/152.txt,sport,Football,Olympics
+sport/153.txt,sport,Football,Olympics
+sport/154.txt,sport,Football,Olympics
+sport/155.txt,sport,Football,Olympics
+sport/156.txt,sport,Football,Olympics
+sport/157.txt,sport,Football,Olympics
+sport/158.txt,sport,Football,Olympics
+sport/159.txt,sport,Football,Olympics
+sport/160.txt,sport,Football,Olympics
+sport/161.txt,sport,Football,Olympics
+sport/162.txt,sport,Football,Olympics
+sport/163.txt,sport,Football,Olympics
+sport/164.txt,sport,Football,Olympics
+sport/165.txt,sport,Football,Olympics
+sport/166.txt,sport,Football,Olympics
+sport/167.txt,sport,Football,Olympics
+sport/168.txt,sport,Football,Olympics
+sport/169.txt,sport,Football,Olympics
+sport/170.txt,sport,Football,Olympics
+sport/171.txt,sport,Football,Olympics
+sport/172.txt,sport,Football,Olympics
+sport/173.txt,sport,Football,Olympics
+sport/174.txt,sport,Football,Olympics
+sport/175.txt,sport,Football,Olympics
+sport/176.txt,sport,Football,Olympics
+sport/177.txt,sport,Football,Olympics
+sport/178.txt,sport,Football,Olympics
+sport/179.txt,sport,Football,Olympics
+sport/180.txt,sport,Football,Olympics
+sport/181.txt,sport,Football,Olympics
+sport/182.txt,sport,Football,Olympics
+sport/183.txt,sport,Football,Olympics
+sport/184.txt,sport,Football,Olympics
+sport/185.txt,sport,Football,Olympics
+sport/186.txt,sport,Football,Olympics
+sport/187.txt,sport,Football,Olympics
+sport/188.txt,sport,Football,Olympics
+sport/189.txt,sport,Football,Olympics
+sport/190.txt,sport,Rugby,Doping
+sport/191.txt,sport,Football,Olympics
+sport/192.txt,sport,Football,Olympics
+sport/193.txt,sport,Football,Olympics
+sport/194.txt,sport,Football,Olympics
+sport/195.txt,sport,Football,Olympics
+sport/196.txt,sport,Football,Olympics
+sport/197.txt,sport,Football,Olympics
+sport/198.txt,sport,Football,Olympics
+sport/199.txt,sport,Football,Olympics
+sport/200.txt,sport,Football,Olympics
+sport/201.txt,sport,Football,Olympics
+sport/202.txt,sport,Football,Olympics
+sport/203.txt,sport,Football,Olympics
+sport/204.txt,sport,Football,Olympics
+sport/205.txt,sport,Football,Olympics
+sport/206.txt,sport,Football,Olympics
+sport/207.txt,sport,Football,Olympics
+sport/208.txt,sport,Rugby,Doping
+sport/209.txt,sport,Football,Olympics
+sport/210.txt,sport,Football,Olympics
+sport/211.txt,sport,Football,Olympics
+sport/212.txt,sport,Rugby,Doping
+sport/213.txt,sport,Football,Olympics
+sport/214.txt,sport,Football,Olympics
+sport/215.txt,sport,Football,Olympics
+sport/216.txt,sport,Football,Olympics
+sport/217.txt,sport,Rugby,Doping
+sport/218.txt,sport,Football,Olympics
+sport/219.txt,sport,Football,Olympics
+sport/220.txt,sport,Football,Olympics
+sport/221.txt,sport,Football,Olympics
+sport/222.txt,sport,Football,Olympics
+sport/223.txt,sport,Football,Olympics
+sport/224.txt,sport,Football,Olympics
+sport/225.txt,sport,Football,Olympics
+sport/226.txt,sport,Football,Olympics
+sport/227.txt,sport,Football,Olympics
+sport/228.txt,sport,Football,Olympics
+sport/229.txt,sport,Football,Olympics
+sport/230.txt,sport,Football,Olympics
+sport/231.txt,sport,Football,Olympics
+sport/232.txt,sport,Football,Olympics
+sport/233.txt,sport,Football,Olympics
+sport/234.txt,sport,Football,Olympics
+sport/235.txt,sport,Football,Olympics
+sport/236.txt,sport,Football,Olympics
+sport/237.txt,sport,Football,Olympics
+sport/238.txt,sport,Football,Olympics
+sport/239.txt,sport,Football,Olympics
+sport/240.txt,sport,Football,Olympics
+sport/241.txt,sport,Tennis,Tennis
+sport/242.txt,sport,Football,Olympics
+sport/243.txt,sport,Football,Olympics
+sport/244.txt,sport,Football,Olympics
+sport/245.txt,sport,Football,Olympics
+sport/246.txt,sport,Football,Olympics
+sport/247.txt,sport,Football,Olympics
+sport/248.txt,sport,Football,Olympics
+sport/249.txt,sport,Football,Olympics
+sport/250.txt,sport,Football,Olympics
+sport/251.txt,sport,Football,Olympics
+sport/252.txt,sport,Football,Olympics
+sport/253.txt,sport,Football,Olympics
+sport/254.txt,sport,Football,Olympics
+sport/255.txt,sport,Football,Olympics
+sport/256.txt,sport,Football,Olympics
+sport/257.txt,sport,Football,Olympics
+sport/258.txt,sport,Football,Olympics
+sport/259.txt,sport,Football,Olympics
+sport/260.txt,sport,Football,Olympics
+sport/261.txt,sport,Football,Olympics
+sport/262.txt,sport,Football,Olympics
+sport/263.txt,sport,Football,Olympics
+sport/264.txt,sport,Football,Olympics
+sport/265.txt,sport,Football,Olympics
+sport/266.txt,sport,Football,Olympics
+sport/267.txt,sport,Football,Olympics
+sport/268.txt,sport,Football,Olympics
+sport/269.txt,sport,Football,Olympics
+sport/270.txt,sport,Football,Olympics
+sport/271.txt,sport,Athletics,Football
+sport/272.txt,sport,Football,Olympics
+sport/273.txt,sport,Football,Olympics
+sport/274.txt,sport,Football,Olympics
+sport/275.txt,sport,Football,Olympics
+sport/276.txt,sport,Football,Olympics
+sport/277.txt,sport,Football,Olympics
+sport/278.txt,sport,Football,Olympics
+sport/279.txt,sport,Football,Olympics
+sport/280.txt,sport,Football,Olympics
+sport/281.txt,sport,Football,Olympics
+sport/282.txt,sport,Football,Olympics
+sport/283.txt,sport,Football,Olympics
+sport/284.txt,sport,Rugby,Doping
+sport/285.txt,sport,Rugby,Doping
+sport/286.txt,sport,Rugby,Doping
+sport/287.txt,sport,Rugby,Doping
+sport/288.txt,sport,Rugby,Doping
+sport/289.txt,sport,Rugby,Doping
+sport/290.txt,sport,Rugby,Doping
+sport/291.txt,sport,Rugby,Doping
+sport/292.txt,sport,Rugby,Doping
+sport/293.txt,sport,Rugby,Doping
+sport/294.txt,sport,Rugby,Doping
+sport/295.txt,sport,Rugby,Doping
+sport/296.txt,sport,Rugby,Doping
+sport/297.txt,sport,Rugby,Doping
+sport/298.txt,sport,Rugby,Doping
+sport/299.txt,sport,Rugby,Doping
+sport/300.txt,sport,Rugby,Doping
+sport/301.txt,sport,Rugby,Doping
+sport/302.txt,sport,Rugby,Doping
+sport/303.txt,sport,Rugby,Doping
+sport/304.txt,sport,Rugby,Doping
+sport/305.txt,sport,Rugby,Doping
+sport/306.txt,sport,Rugby,Doping
+sport/307.txt,sport,Rugby,Doping
+sport/308.txt,sport,Rugby,Doping
+sport/309.txt,sport,Rugby,Doping
+sport/310.txt,sport,Rugby,Doping
+sport/311.txt,sport,Rugby,Doping
+sport/312.txt,sport,Rugby,Doping
+sport/313.txt,sport,Rugby,Doping
+sport/314.txt,sport,Rugby,Doping
+sport/315.txt,sport,Rugby,Doping
+sport/316.txt,sport,Rugby,Doping
+sport/317.txt,sport,Rugby,Doping
+sport/318.txt,sport,Rugby,Doping
+sport/319.txt,sport,Rugby,Doping
+sport/320.txt,sport,Rugby,Doping
+sport/321.txt,sport,Rugby,Doping
+sport/322.txt,sport,Rugby,Doping
+sport/323.txt,sport,Rugby,Doping
+sport/324.txt,sport,Rugby,Doping
+sport/325.txt,sport,Rugby,Doping
+sport/326.txt,sport,Rugby,Doping
+sport/327.txt,sport,Rugby,Doping
+sport/328.txt,sport,Rugby,Doping
+sport/329.txt,sport,Rugby,Doping
+sport/330.txt,sport,Rugby,Doping
+sport/331.txt,sport,Rugby,Doping
+sport/332.txt,sport,Rugby,Doping
+sport/333.txt,sport,Rugby,Doping
+sport/334.txt,sport,Rugby,Doping
+sport/335.txt,sport,Rugby,Doping
+sport/336.txt,sport,Rugby,Doping
+sport/337.txt,sport,Rugby,Doping
+sport/338.txt,sport,Rugby,Doping
+sport/339.txt,sport,Rugby,Doping
+sport/340.txt,sport,Rugby,Doping
+sport/341.txt,sport,Rugby,Doping
+sport/342.txt,sport,Rugby,Doping
+sport/343.txt,sport,Rugby,Doping
+sport/344.txt,sport,Rugby,Doping
+sport/345.txt,sport,Rugby,Doping
+sport/346.txt,sport,Rugby,Doping
+sport/347.txt,sport,Rugby,Doping
+sport/348.txt,sport,Rugby,Doping
+sport/349.txt,sport,Rugby,Doping
+sport/350.txt,sport,Rugby,Doping
+sport/351.txt,sport,Rugby,Doping
+sport/352.txt,sport,Rugby,Doping
+sport/353.txt,sport,Rugby,Doping
+sport/354.txt,sport,Rugby,Doping
+sport/355.txt,sport,Rugby,Doping
+sport/356.txt,sport,Rugby,Doping
+sport/357.txt,sport,Rugby,Doping
+sport/358.txt,sport,Rugby,Doping
+sport/359.txt,sport,Rugby,Doping
+sport/360.txt,sport,Rugby,Doping
+sport/361.txt,sport,Rugby,Doping
+sport/362.txt,sport,Rugby,Doping
+sport/363.txt,sport,Rugby,Doping
+sport/364.txt,sport,Rugby,Doping
+sport/365.txt,sport,Rugby,Doping
+sport/366.txt,sport,Rugby,Doping
+sport/367.txt,sport,Rugby,Doping
+sport/368.txt,sport,Rugby,Doping
+sport/369.txt,sport,Rugby,Doping
+sport/370.txt,sport,Rugby,Doping
+sport/371.txt,sport,Rugby,Doping
+sport/372.txt,sport,Rugby,Doping
+sport/373.txt,sport,Rugby,Doping
+sport/374.txt,sport,Rugby,Doping
+sport/375.txt,sport,Rugby,Doping
+sport/376.txt,sport,Rugby,Doping
+sport/377.txt,sport,Rugby,Doping
+sport/378.txt,sport,Rugby,Doping
+sport/379.txt,sport,Rugby,Doping
+sport/380.txt,sport,Rugby,Doping
+sport/381.txt,sport,Rugby,Doping
+sport/382.txt,sport,Rugby,Doping
+sport/383.txt,sport,Rugby,Doping
+sport/384.txt,sport,Rugby,Doping
+sport/385.txt,sport,Rugby,Doping
+sport/386.txt,sport,Rugby,Doping
+sport/387.txt,sport,Rugby,Doping
+sport/388.txt,sport,Rugby,Doping
+sport/389.txt,sport,Rugby,Doping
+sport/390.txt,sport,Rugby,Doping
+sport/391.txt,sport,Rugby,Doping
+sport/392.txt,sport,Rugby,Doping
+sport/393.txt,sport,Rugby,Doping
+sport/394.txt,sport,Rugby,Doping
+sport/395.txt,sport,Rugby,Doping
+sport/396.txt,sport,Rugby,Doping
+sport/397.txt,sport,Rugby,Doping
+sport/398.txt,sport,Rugby,Doping
+sport/399.txt,sport,Rugby,Doping
+sport/400.txt,sport,Rugby,Doping
+sport/401.txt,sport,Rugby,Doping
+sport/402.txt,sport,Rugby,Doping
+sport/403.txt,sport,Rugby,Doping
+sport/404.txt,sport,Rugby,Doping
+sport/405.txt,sport,Rugby,Doping
+sport/406.txt,sport,Rugby,Doping
+sport/407.txt,sport,Rugby,Doping
+sport/408.txt,sport,Rugby,Doping
+sport/409.txt,sport,Rugby,Doping
+sport/410.txt,sport,Rugby,Doping
+sport/411.txt,sport,Rugby,Doping
+sport/412.txt,sport,Rugby,Doping
+sport/413.txt,sport,Rugby,Doping
+sport/414.txt,sport,Rugby,Doping
+sport/415.txt,sport,Rugby,Doping
+sport/416.txt,sport,Rugby,Doping
+sport/417.txt,sport,Rugby,Doping
+sport/418.txt,sport,Rugby,Doping
+sport/419.txt,sport,Rugby,Doping
+sport/420.txt,sport,Rugby,Doping
+sport/421.txt,sport,Tennis,Tennis
+sport/422.txt,sport,Tennis,Tennis
+sport/423.txt,sport,Tennis,Tennis
+sport/424.txt,sport,Tennis,Tennis
+sport/425.txt,sport,Tennis,Tennis
+sport/426.txt,sport,Tennis,Tennis
+sport/427.txt,sport,Tennis,Tennis
+sport/428.txt,sport,Tennis,Tennis
+sport/429.txt,sport,Tennis,Tennis
+sport/430.txt,sport,Tennis,Tennis
+sport/431.txt,sport,Tennis,Tennis
+sport/432.txt,sport,Tennis,Tennis
+sport/433.txt,sport,Tennis,Tennis
+sport/434.txt,sport,Tennis,Tennis
+sport/435.txt,sport,Tennis,Tennis
+sport/436.txt,sport,Tennis,Tennis
+sport/437.txt,sport,Tennis,Tennis
+sport/438.txt,sport,Tennis,Tennis
+sport/439.txt,sport,Tennis,Tennis
+sport/440.txt,sport,Tennis,Tennis
+sport/441.txt,sport,Tennis,Tennis
+sport/442.txt,sport,Tennis,Tennis
+sport/443.txt,sport,Tennis,Tennis
+sport/444.txt,sport,Tennis,Tennis
+sport/445.txt,sport,Tennis,Tennis
+sport/446.txt,sport,Tennis,Tennis
+sport/447.txt,sport,Tennis,Tennis
+sport/448.txt,sport,Tennis,Tennis
+sport/449.txt,sport,Tennis,Tennis
+sport/450.txt,sport,Tennis,Tennis
+sport/451.txt,sport,Tennis,Tennis
+sport/452.txt,sport,Tennis,Tennis
+sport/453.txt,sport,Tennis,Tennis
+sport/454.txt,sport,Tennis,Tennis
+sport/455.txt,sport,Tennis,Tennis
+sport/456.txt,sport,Tennis,Tennis
+sport/457.txt,sport,Tennis,Tennis
+sport/458.txt,sport,Tennis,Tennis
+sport/459.txt,sport,Tennis,Tennis
+sport/460.txt,sport,Tennis,Tennis
+sport/461.txt,sport,Tennis,Tennis
+sport/462.txt,sport,Tennis,Tennis
+sport/463.txt,sport,Tennis,Tennis
+sport/464.txt,sport,Tennis,Tennis
+sport/465.txt,sport,Tennis,Tennis
+sport/466.txt,sport,Tennis,Tennis
+sport/467.txt,sport,Tennis,Tennis
+sport/468.txt,sport,Tennis,Tennis
+sport/469.txt,sport,Tennis,Tennis
+sport/470.txt,sport,Tennis,Tennis
+sport/471.txt,sport,Tennis,Tennis
+sport/472.txt,sport,Tennis,Tennis
+sport/473.txt,sport,Tennis,Tennis
+sport/474.txt,sport,Tennis,Tennis
+sport/475.txt,sport,Tennis,Tennis
+sport/476.txt,sport,Tennis,Tennis
+sport/477.txt,sport,Tennis,Tennis
+sport/478.txt,sport,Tennis,Tennis
+sport/479.txt,sport,Tennis,Tennis
+sport/480.txt,sport,Tennis,Tennis
+sport/481.txt,sport,Tennis,Tennis
+sport/482.txt,sport,Tennis,Tennis
+sport/483.txt,sport,Tennis,Tennis
+sport/484.txt,sport,Tennis,Tennis
+sport/485.txt,sport,Tennis,Tennis
+sport/486.txt,sport,Tennis,Tennis
+sport/487.txt,sport,Tennis,Tennis
+sport/488.txt,sport,Tennis,Tennis
+sport/489.txt,sport,Tennis,Tennis
+sport/490.txt,sport,Tennis,Tennis
+sport/491.txt,sport,Tennis,Tennis
+sport/492.txt,sport,Tennis,Tennis
+sport/493.txt,sport,Tennis,Tennis
+sport/494.txt,sport,Tennis,Tennis
+sport/495.txt,sport,Tennis,Tennis
+sport/496.txt,sport,Tennis,Tennis
+sport/497.txt,sport,Tennis,Tennis
+sport/498.txt,sport,Tennis,Tennis
+sport/499.txt,sport,Tennis,Tennis
+sport/500.txt,sport,Tennis,Tennis
+sport/501.txt,sport,Tennis,Tennis
+sport/502.txt,sport,Tennis,Tennis
+sport/503.txt,sport,Tennis,Tennis
+sport/504.txt,sport,Tennis,Tennis
+sport/505.txt,sport,Tennis,Tennis
+sport/506.txt,sport,Tennis,Tennis
+sport/507.txt,sport,Tennis,Tennis
+sport/508.txt,sport,Tennis,Tennis
+sport/509.txt,sport,Tennis,Tennis
+sport/510.txt,sport,Tennis,Tennis
+sport/511.txt,sport,Tennis,Tennis
+tech/001.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/002.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/003.txt,tech,Cybersecurity,Broadband
+tech/004.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/005.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/006.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/007.txt,tech,Cybersecurity,Broadband
+tech/008.txt,tech,Cybersecurity,Broadband
+tech/009.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/010.txt,tech,Search & Web Browsers,Mobile Devices
+tech/011.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/012.txt,tech,Miscellaneous,Miscellaneous
+tech/013.txt,tech,Miscellaneous,Miscellaneous
+tech/014.txt,tech,Miscellaneous,Miscellaneous
+tech/015.txt,tech,Gaming,Gaming
+tech/016.txt,tech,Miscellaneous,Miscellaneous
+tech/017.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/018.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/019.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/020.txt,tech,Cybersecurity,Broadband
+tech/021.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/022.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/023.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/024.txt,tech,Gaming,Gaming
+tech/025.txt,tech,Gaming,Gaming
+tech/026.txt,tech,Cybersecurity,Broadband
+tech/027.txt,tech,Cybersecurity,Broadband
+tech/028.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/029.txt,tech,Miscellaneous,Miscellaneous
+tech/030.txt,tech,Miscellaneous,Miscellaneous
+tech/031.txt,tech,Cybersecurity,Broadband
+tech/032.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/033.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/034.txt,tech,Cybersecurity,Broadband
+tech/035.txt,tech,Miscellaneous,Miscellaneous
+tech/036.txt,tech,Cybersecurity,Broadband
+tech/037.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/038.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/039.txt,tech,Cybersecurity,Broadband
+tech/040.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/041.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/042.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/043.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/044.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/045.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/046.txt,tech,Gaming,Gaming
+tech/047.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/048.txt,tech,Miscellaneous,Miscellaneous
+tech/049.txt,tech,Cybersecurity,Broadband
+tech/050.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/051.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/052.txt,tech,Gaming,Gaming
+tech/053.txt,tech,Search & Web Browsers,Mobile Devices
+tech/054.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/055.txt,tech,Cybersecurity,Broadband
+tech/056.txt,tech,Gaming,Gaming
+tech/057.txt,tech,Gaming,Gaming
+tech/058.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/059.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/060.txt,tech,Cybersecurity,Broadband
+tech/061.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/062.txt,tech,Miscellaneous,Miscellaneous
+tech/063.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/064.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/065.txt,tech,Search & Web Browsers,Mobile Devices
+tech/066.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/067.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/068.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/069.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/070.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/071.txt,tech,Gaming,Gaming
+tech/072.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/073.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/074.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/075.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/076.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/077.txt,tech,Cybersecurity,Broadband
+tech/078.txt,tech,Miscellaneous,Miscellaneous
+tech/079.txt,tech,Cybersecurity,Broadband
+tech/080.txt,tech,Miscellaneous,Miscellaneous
+tech/081.txt,tech,Search & Web Browsers,Mobile Devices
+tech/082.txt,tech,Gaming,Gaming
+tech/083.txt,tech,Cybersecurity,Broadband
+tech/084.txt,tech,Gaming,Gaming
+tech/085.txt,tech,Search & Web Browsers,Mobile Devices
+tech/086.txt,tech,Cybersecurity,Broadband
+tech/087.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/088.txt,tech,Miscellaneous,Miscellaneous
+tech/089.txt,tech,Search & Web Browsers,Mobile Devices
+tech/090.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/091.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/092.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/093.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/094.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/095.txt,tech,Gaming,Gaming
+tech/096.txt,tech,Cybersecurity,Broadband
+tech/097.txt,tech,Cybersecurity,Broadband
+tech/098.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/099.txt,tech,Miscellaneous,Miscellaneous
+tech/100.txt,tech,Gaming,Gaming
+tech/101.txt,tech,Cybersecurity,Broadband
+tech/102.txt,tech,Miscellaneous,Miscellaneous
+tech/103.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/104.txt,tech,Gaming,Gaming
+tech/105.txt,tech,Cybersecurity,Broadband
+tech/106.txt,tech,Miscellaneous,Miscellaneous
+tech/107.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/108.txt,tech,Search & Web Browsers,Mobile Devices
+tech/109.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/110.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/111.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/112.txt,tech,Gaming,Gaming
+tech/113.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/114.txt,tech,Gaming,Gaming
+tech/115.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/116.txt,tech,Cybersecurity,Broadband
+tech/117.txt,tech,Cybersecurity,Broadband
+tech/118.txt,tech,Cybersecurity,Broadband
+tech/119.txt,tech,Gaming,Gaming
+tech/120.txt,tech,Cybersecurity,Broadband
+tech/121.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/122.txt,tech,Cybersecurity,Broadband
+tech/123.txt,tech,Cybersecurity,Broadband
+tech/124.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/125.txt,tech,Gaming,Gaming
+tech/126.txt,tech,Gaming,Gaming
+tech/127.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/128.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/129.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/130.txt,tech,Gaming,Gaming
+tech/131.txt,tech,Cybersecurity,Broadband
+tech/132.txt,tech,Cybersecurity,Broadband
+tech/133.txt,tech,Miscellaneous,Miscellaneous
+tech/134.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/135.txt,tech,Gaming,Gaming
+tech/136.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/137.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/138.txt,tech,Search & Web Browsers,Mobile Devices
+tech/139.txt,tech,Gaming,Gaming
+tech/140.txt,tech,Gaming,Gaming
+tech/141.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/142.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/143.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/144.txt,tech,Gaming,Gaming
+tech/145.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/146.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/147.txt,tech,Cybersecurity,Broadband
+tech/148.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/149.txt,tech,Miscellaneous,Miscellaneous
+tech/150.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/151.txt,tech,Miscellaneous,Miscellaneous
+tech/152.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/153.txt,tech,Gaming,Gaming
+tech/154.txt,tech,Gaming,Gaming
+tech/155.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/156.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/157.txt,tech,Gaming,Gaming
+tech/158.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/159.txt,tech,Cybersecurity,Broadband
+tech/160.txt,tech,Gaming,Gaming
+tech/161.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/162.txt,tech,Miscellaneous,Miscellaneous
+tech/163.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/164.txt,tech,Cybersecurity,Broadband
+tech/165.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/166.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/167.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/168.txt,tech,Search & Web Browsers,Mobile Devices
+tech/169.txt,tech,Gaming,Gaming
+tech/170.txt,tech,Gaming,Gaming
+tech/171.txt,tech,Gaming,Gaming
+tech/172.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/173.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/174.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/175.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/176.txt,tech,Cybersecurity,Broadband
+tech/177.txt,tech,Cybersecurity,Broadband
+tech/178.txt,tech,Gaming,Gaming
+tech/179.txt,tech,Cybersecurity,Broadband
+tech/180.txt,tech,Miscellaneous,Miscellaneous
+tech/181.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/182.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/183.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/184.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/185.txt,tech,Gaming,Gaming
+tech/186.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/187.txt,tech,Cybersecurity,Broadband
+tech/188.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/189.txt,tech,Cybersecurity,Broadband
+tech/190.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/191.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/192.txt,tech,Gaming,Gaming
+tech/193.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/194.txt,tech,Cybersecurity,Broadband
+tech/195.txt,tech,Gaming,Gaming
+tech/196.txt,tech,Search & Web Browsers,Mobile Devices
+tech/197.txt,tech,Cybersecurity,Broadband
+tech/198.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/199.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/200.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/201.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/202.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/203.txt,tech,Gaming,Gaming
+tech/204.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/205.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/206.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/207.txt,tech,Cybersecurity,Broadband
+tech/208.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/209.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/210.txt,tech,Cybersecurity,Broadband
+tech/211.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/212.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/213.txt,tech,Search & Web Browsers,Mobile Devices
+tech/214.txt,tech,Cybersecurity,Broadband
+tech/215.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/216.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/217.txt,tech,Cybersecurity,Broadband
+tech/218.txt,tech,Gaming,Gaming
+tech/219.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/220.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/221.txt,tech,Gaming,Gaming
+tech/222.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/223.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/224.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/225.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/226.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/227.txt,tech,Cybersecurity,Broadband
+tech/228.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/229.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/230.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/231.txt,tech,Gaming,Gaming
+tech/232.txt,tech,Search & Web Browsers,Mobile Devices
+tech/233.txt,tech,Gaming,Gaming
+tech/234.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/235.txt,tech,Cybersecurity,Broadband
+tech/236.txt,tech,Search & Web Browsers,Mobile Devices
+tech/237.txt,tech,Search & Web Browsers,Mobile Devices
+tech/238.txt,tech,Gaming,Gaming
+tech/239.txt,tech,Cybersecurity,Broadband
+tech/240.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/241.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/242.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/243.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/244.txt,tech,Gaming,Gaming
+tech/245.txt,tech,Gaming,Gaming
+tech/246.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/247.txt,tech,Gaming,Gaming
+tech/248.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/249.txt,tech,Gaming,Gaming
+tech/250.txt,tech,Cybersecurity,Broadband
+tech/251.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/252.txt,tech,Cybersecurity,Broadband
+tech/253.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/254.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/255.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/256.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/257.txt,tech,Cybersecurity,Broadband
+tech/258.txt,tech,Miscellaneous,Miscellaneous
+tech/259.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/260.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/261.txt,tech,Search & Web Browsers,Mobile Devices
+tech/262.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/263.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/264.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/265.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/266.txt,tech,Gaming,Gaming
+tech/267.txt,tech,Search & Web Browsers,Mobile Devices
+tech/268.txt,tech,Miscellaneous,Miscellaneous
+tech/269.txt,tech,Search & Web Browsers,Mobile Devices
+tech/270.txt,tech,Cybersecurity,Broadband
+tech/271.txt,tech,Cybersecurity,Broadband
+tech/272.txt,tech,Cybersecurity,Broadband
+tech/273.txt,tech,Cybersecurity,Broadband
+tech/274.txt,tech,Gaming,Gaming
+tech/275.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/276.txt,tech,Gaming,Gaming
+tech/277.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/278.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/279.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/280.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/281.txt,tech,Cybersecurity,Broadband
+tech/282.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/283.txt,tech,Gaming,Gaming
+tech/284.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/285.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/286.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/287.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/288.txt,tech,Gaming,Gaming
+tech/289.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/290.txt,tech,Cybersecurity,Broadband
+tech/291.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/292.txt,tech,Cybersecurity,Broadband
+tech/293.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/294.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/295.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/296.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/297.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/298.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/299.txt,tech,Cybersecurity,Broadband
+tech/300.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/301.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/302.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/303.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/304.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/305.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/306.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/307.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/308.txt,tech,Cybersecurity,Broadband
+tech/309.txt,tech,Gaming,Gaming
+tech/310.txt,tech,Search & Web Browsers,Mobile Devices
+tech/311.txt,tech,Gaming,Gaming
+tech/312.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/313.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/314.txt,tech,Cybersecurity,Broadband
+tech/315.txt,tech,Cybersecurity,Broadband
+tech/316.txt,tech,Cybersecurity,Broadband
+tech/317.txt,tech,Gaming,Gaming
+tech/318.txt,tech,Miscellaneous,Miscellaneous
+tech/319.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/320.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/321.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/322.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/323.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/324.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/325.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/326.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/327.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/328.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/329.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/330.txt,tech,Miscellaneous,Miscellaneous
+tech/331.txt,tech,Miscellaneous,Miscellaneous
+tech/332.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/333.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/334.txt,tech,Cybersecurity,Broadband
+tech/335.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/336.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/337.txt,tech,Search & Web Browsers,Mobile Devices
+tech/338.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/339.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/340.txt,tech,Cybersecurity,Broadband
+tech/341.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/342.txt,tech,Miscellaneous,Miscellaneous
+tech/343.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/344.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/345.txt,tech,Gaming,Gaming
+tech/346.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/347.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/348.txt,tech,Gaming,Gaming
+tech/349.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/350.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/351.txt,tech,Gaming,Gaming
+tech/352.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/353.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/354.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/355.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/356.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/357.txt,tech,Cybersecurity,Broadband
+tech/358.txt,tech,Cybersecurity,Broadband
+tech/359.txt,tech,Miscellaneous,Miscellaneous
+tech/360.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/361.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/362.txt,tech,Cybersecurity,Broadband
+tech/363.txt,tech,Gaming,Gaming
+tech/364.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/365.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/366.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/367.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/368.txt,tech,Cybersecurity,Broadband
+tech/369.txt,tech,Cybersecurity,Broadband
+tech/370.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/371.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/372.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/373.txt,tech,Cybersecurity,Broadband
+tech/374.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/375.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/376.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/377.txt,tech,Cybersecurity,Broadband
+tech/378.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/379.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/380.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/381.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/382.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/383.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/384.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/385.txt,tech,Cybersecurity,Broadband
+tech/386.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/387.txt,tech,Cybersecurity,Broadband
+tech/388.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/389.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/390.txt,tech,Cybersecurity,Broadband
+tech/391.txt,tech,Piracy & File Sharing,Cybersecurity
+tech/392.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/393.txt,tech,Search & Web Browsers,Mobile Devices
+tech/394.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/395.txt,tech,Mobile & Emerging Tech,Search Engines
+tech/396.txt,tech,Gaming,Gaming
+tech/397.txt,tech,Broadband & Digital TV,Piracy & P2P
+tech/398.txt,tech,Cybersecurity,Broadband
+tech/399.txt,tech,Miscellaneous,Miscellaneous
+tech/400.txt,tech,Cybersecurity,Broadband
+tech/401.txt,tech,Gaming,Gaming
